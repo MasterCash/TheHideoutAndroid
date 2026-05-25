@@ -58,7 +58,7 @@ The new app should pick one (recommendation: Realm or modern Room — not both) 
 
 ### 3. User progress & social (Firebase)
 - **Firestore** stores per-user authoritative state: `users/{uid}` (FSUser doc), `loadouts/{loadoutId}` (saved weapon builds). See [`data/firebase.md`](../data/firebase.md#firestore).
-- **Realtime DB** stores collaborative / fast-update state: teams, price alerts, tracker progress at two hosts (`hideout-tracker.firebaseio.com`, `hideout-flea-market.firebaseio.com`). See [`data/firebase.md`](../data/firebase.md#realtime-database).
+- **Realtime DB** stores collaborative / fast-update state: teams, price alerts, tracker progress at two hosts (`hideout-tracker.firebaseio.com`, `hideout-flea-market.firebaseio.com`). See [`data/firebase.md`](../data/firebase.md#realtime-database-hideout-tracker).
 - **Anonymous auth** is created on first launch; the user can later upgrade to a real account (email / phone / Google / GitHub) via FirebaseUI without losing data. See [`infrastructure/auth.md`](../infrastructure/auth.md).
 
 ### 4. Push notifications (FCM)

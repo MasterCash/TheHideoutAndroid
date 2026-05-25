@@ -8,7 +8,7 @@ For the rewrite: keep DataStore but wrap it in a `@Singleton` Hilt class instead
 
 `"user"` — single DataStore Preferences file. Defined by `DataStoreStorage(name = "user")`.
 
-There's a second DataStore `"favorites"` used by `Favorites.kt` for item/barter/craft favorites (see [`features/flea-market.md`](../features/flea-market.md#favorites)).
+There's a second DataStore `"favorites"` used by `Favorites.kt` for item/barter/craft favorites (see [`features/flea-market.md`](../features/flea-market.md#favorites-tab-fleamarketfavoriteslist)).
 
 ## All settings
 

@@ -7,7 +7,7 @@ Three utility screens collected in the drawer's "Tools" section.
 - Bitcoin Price (id 401) — see [`bitcoin.md`](bitcoin.md)
 - Currency Converter (id 402) — see [`currency.md`](currency.md)
 - Sensitivity Calculator (id 403) — covered here
-- Trader Restock Timers (id 404) — see [`traders.md#restock-timers`](traders.md)
+- Trader Restock Timers (id 404) — see [`traders.md`](traders.md#restocktimersscreen-drawer-route-restock)
 - Price Alerts (id 405) — covered here
 - Server Pings (id 406) — covered here
 - Item Scanner (id 407) — see [`ocr.md`](ocr.md)

@@ -144,5 +144,5 @@ None observed.
 
 - Use the v2 Realm `HideoutStation` models — they have richer requirement modeling than the bundled JSON.
 - The dual write (RTDB + Firestore) is unnecessary; pick Firestore.
-- The "Items Needed" tab overlaps with the cross-cutting [Needed Items grid](flea-market.md#needed-items-grid) — consolidate the two if possible.
+- The "Items Needed" tab overlaps with the cross-cutting [Needed Items grid](flea-market.md#needed-items-tab-fleamarketneededscreen) — consolidate the two if possible.
 - The cost-to-build calculation should use cached prices from the local DB, not Apollo.

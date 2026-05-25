@@ -25,7 +25,7 @@ Every user-facing feature in the app, with a one-line summary and a link to the 
 
 - [Quests](quests.md) — `quests` — Tracker for all quests by trader, with objective progress, FIR requirements, prerequisites. In-raid focused mode.
 - [Hideout](hideout.md) — `hideout` — Build tracker for hideout stations; per-station detail with required items, prerequisites, level XP.
-- [Needed Items grid](flea-market.md#needed-items-grid) — `neededGrid` — Cross-section view: items the user still needs for quests + hideout combined.
+- [Needed Items grid](flea-market.md#needed-items-tab-fleamarketneededscreen) — `neededGrid` — Cross-section view: items the user still needs for quests + hideout combined.
 
 ## Maps & combat
 
@@ -35,9 +35,9 @@ Every user-facing feature in the app, with a one-line summary and a link to the 
 
 ## Tools
 
-- [Sensitivity Calculator](tools.md#sensitivity-calculator) — `sensitivity` — Convert DPI + game sensitivity into mouse-cm/360.
-- [Server Ping](tools.md#server-ping) — `server_pings` — Ping every EFT server, color-coded latency.
-- [Price Alerts](tools.md#price-alerts) — `price_alerts` — Manage flea-market price alerts (above/below threshold) with push notifications.
+- [Sensitivity Calculator](tools.md#sensitivity-calculator--route-sensitivity) — `sensitivity` — Convert DPI + game sensitivity into mouse-cm/360.
+- [Server Ping](tools.md#server-pings--route-server_pings) — `server_pings` — Ping every EFT server, color-coded latency.
+- [Price Alerts](tools.md#price-alerts--route-price_alerts) — `price_alerts` — Manage flea-market price alerts (above/below threshold) with push notifications.
 - [Item Scanner](ocr.md) — `ItemScannerActivity` — ML Kit OCR of the in-game flea screen; reads item names and shows prices.
 
 ## Social
