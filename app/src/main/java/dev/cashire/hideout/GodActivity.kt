@@ -3,7 +3,7 @@ package dev.cashire.hideout
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.lifecycle.lifecycleScope
-import com.apollographql.apollo3.ApolloClient
+import dev.cashire.hideout.tarkovapi.api.TarkovDevApi
 import dev.cashire.hideout.tarkovapi.UserSettingsModel
 import dev.cashire.hideout.utils.keepScreenOn
 import dev.cashire.hideout.utils.userFirestore
@@ -19,7 +19,7 @@ import javax.inject.Inject
 open class GodActivity : ComponentActivity() {
 
     @Inject
-    lateinit var apolloClient: ApolloClient
+    lateinit var tarkovDevApi: TarkovDevApi
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

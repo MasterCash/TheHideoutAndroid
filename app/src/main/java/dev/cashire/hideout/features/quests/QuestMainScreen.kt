@@ -774,7 +774,7 @@ private fun QuestCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Image(
-                    painter = painterResource(id = quest.trader().icon),
+                    painter = rememberAsyncImagePainter(quest.traderImage()),
                     contentDescription = "",
                     modifier = Modifier
                         .border(
@@ -795,7 +795,7 @@ private fun QuestCard(
                 )
                 Text(
                     modifier = Modifier.padding(start = 16.dp),
-                    text = "${quest.trader().id}", style = MaterialTheme.typography.caption
+                    text = quest.traderName(), style = MaterialTheme.typography.caption
                 )
             }
             Row(

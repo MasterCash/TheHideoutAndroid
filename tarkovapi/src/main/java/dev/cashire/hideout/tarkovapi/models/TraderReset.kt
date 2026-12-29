@@ -1,7 +1,6 @@
 package dev.cashire.hideout.tarkovapi.models
 
 import android.text.format.DateUtils
-import dev.cashire.hideout.tarkovapi.TraderResetTimersQuery
 import java.text.SimpleDateFormat
 import java.util.*
 
@@ -46,16 +45,4 @@ data class TraderReset(
         }
         return this
     }
-}
-
-fun TraderResetTimersQuery.Data.toObj(): TraderReset {
-    return TraderReset(
-        traderResetTimes = traderResetTimes?.map {
-            TraderReset.TraderResetTime(
-                it?.name,
-                it?.resetTimestamp,
-                null
-            )
-        } ?: emptyList()
-    )
 }

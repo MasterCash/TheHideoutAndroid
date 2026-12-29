@@ -54,7 +54,6 @@ import dev.cashire.hideout.tarkovapi.UserSettingsModel
 import dev.cashire.hideout.tarkovapi.repository.TarkovRepo
 import dev.cashire.hideout.tarkovapi.room.enums.ItemTypes
 import dev.cashire.hideout.tarkovapi.room.models.*
-import dev.cashire.hideout.tarkovapi.type.ItemSourceName
 import dev.cashire.hideout.tarkovapi.type.ItemType
 import dev.cashire.hideout.tarkovapi.utils.asCurrency
 import dev.cashire.hideout.tarkovapi.utils.openActivity
@@ -946,7 +945,7 @@ class FleaItemDetail : GodActivity() {
                         val quest by tarkovRepo.getQuestsWithObjectiveID("%id\":${it.key}%").collectAsState(null)
 
                         BasicStatRow(
-                            title = ("${quest?.trader()?.id} Quest: ${quest?.title ?: "Unknown"}").toUpperCase(),
+                            title = ("${quest?.traderName()} Quest: ${quest?.title ?: "Unknown"}").toUpperCase(),
                             text = "${it.value}",
                             Modifier.clickable {
                                 userRefTracker("items/$itemID/questObjective/${it.key}").removeValue()
@@ -1094,7 +1093,7 @@ class FleaItemDetail : GodActivity() {
                     Column {
                         Box {
                             Image(
-                                rememberAsyncImagePainter(quest.trader().icon),
+                                rememberAsyncImagePainter(quest.traderImage()),
                                 contentDescription = null,
                                 modifier = Modifier
                                     .width(72.dp)
@@ -1841,7 +1840,7 @@ class FleaItemDetail : GodActivity() {
                 ) {
                     itemsIndexed(prices?.filter { it.price != 0 }?.sortedBy { it.price } ?: emptyList()) { index, item ->
                         val isUnlocked = if (item.isQuestLocked()) {
-                            val questID = item.requirements.find { it.type == "questCompleted" }?.value
+                            val questID = item.requiredQuestId()
                             fsUser.value?.progress?.isQuestCompleted(questID.toString()) == true
                         } else {
                             item.isRequirementMet()
@@ -1864,7 +1863,7 @@ class FleaItemDetail : GodActivity() {
         val scope = rememberCoroutineScope()
 
         val isQuestLocked = if (item.isQuestLocked()) {
-            val questID = item.requirements.find { it.type == "questCompleted" }?.value
+            val questID = item.requiredQuestId()
             fsUser?.progress?.isQuestCompleted(questID.toString()) == false
         } else {
             false
@@ -1885,7 +1884,7 @@ class FleaItemDetail : GodActivity() {
                         actionLabel = "OPEN QUEST"
                     )
                     when (snackbarResult) {
-                        SnackbarResult.ActionPerformed -> openQuestDetail(item.requirements.find { it.type == "questCompleted" }?.value.toString())
+                        SnackbarResult.ActionPerformed -> openQuestDetail(item.requiredQuestId().orEmpty())
                         else -> {}
                     }
                 }
@@ -1915,15 +1914,7 @@ class FleaItemDetail : GodActivity() {
                 }
 
                 Text(
-                    text = if (item.source == ItemSourceName.peacekeeper.rawValue) {
-                        if (isBuy) {
-                            item.price?.asCurrency("D") ?: ""
-                        } else {
-                            item.price?.roubleToDollar()?.asCurrency("D") ?: ""
-                        }
-                    } else {
-                        item.price?.asCurrency() ?: ""
-                    },
+                    text = item.getPriceAsCurrency() ?: "",
                     style = MaterialTheme.typography.body1,
                     fontSize = 12.sp,
                     fontWeight = if (isHighest) FontWeight.Bold else FontWeight.Normal,

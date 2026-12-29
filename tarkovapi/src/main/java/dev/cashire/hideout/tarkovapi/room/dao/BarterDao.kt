@@ -4,6 +4,7 @@ import androidx.room.Dao
 import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
+import androidx.room.Transaction
 import dev.cashire.hideout.tarkovapi.room.models.Barter
 import kotlinx.coroutines.flow.Flow
 
@@ -26,5 +27,12 @@ interface BarterDao {
     suspend fun insertAll(barters: List<Barter>)
 
     @Query("DELETE FROM barters")
-    fun nukeTable()
+    suspend fun nukeTable()
+
+    /** Swaps the whole table at once, so barters that left the game do not stay behind. */
+    @Transaction
+    suspend fun replaceAll(barters: List<Barter>) {
+        nukeTable()
+        insertAll(barters)
+    }
 }

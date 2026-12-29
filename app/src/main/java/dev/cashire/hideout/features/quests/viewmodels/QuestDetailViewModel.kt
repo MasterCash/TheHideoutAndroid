@@ -81,6 +81,7 @@ class QuestDetailViewModel @Inject constructor(
     }
 
     suspend fun getObjectiveText(questObjective: Quest.QuestObjective): String {
+        questObjective.description?.takeIf { it.isNotEmpty() }?.let { return it }
         val location = mapsList.getMap(questObjective.location?.toInt()) ?: "Any Map"
         val item = if (questObjective.type == "key" || questObjective.targetItem == null) {
             repository.getItemByID(questObjective.target?.get(0) ?: "").firstOrNull()?.pricing

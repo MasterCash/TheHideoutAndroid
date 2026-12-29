@@ -21,11 +21,9 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.apollographql.apollo3.ApolloClient
-import dev.cashire.hideout.tarkovapi.ServerStatusQuery
+import dev.cashire.hideout.tarkovapi.api.TarkovDevApi
 import dev.cashire.hideout.tarkovapi.UserSettingsModel
 import dev.cashire.hideout.tarkovapi.models.ServerStatus
-import dev.cashire.hideout.tarkovapi.models.toObj
 import dev.cashire.hideout.NavActivity
 import dev.cashire.hideout.R
 import dev.cashire.hideout.ui.common.LoadingItem
@@ -34,6 +32,7 @@ import dev.cashire.hideout.compose.theme.DividerDark
 import dev.cashire.hideout.ui.theme.HideoutTheme
 import dev.cashire.hideout.utils.openStatusSite
 import dagger.hilt.android.AndroidEntryPoint
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 import java.lang.Exception
 import javax.inject.Inject
@@ -43,7 +42,7 @@ import javax.inject.Inject
 class ServerStatusActivity : AppCompatActivity() {
 
     @Inject
-    lateinit var apolloClient: ApolloClient
+    lateinit var tarkovDevApi: TarkovDevApi
 
     override fun onBackPressed() {
         if (intent.hasExtra("fromNoti")) {
@@ -67,7 +66,7 @@ class ServerStatusActivity : AppCompatActivity() {
 
                 LaunchedEffect("") {
                     try {
-                        status = apolloClient.query(ServerStatusQuery()).execute().data?.status?.toObj()
+                        status = tarkovDevApi.serverStatus()
                     } catch (e: Exception) {
                         e.printStackTrace()
                     }
@@ -114,13 +113,17 @@ class ServerStatusActivity : AppCompatActivity() {
                                 }
                                 IconButton(onClick = {
                                     scope.launch {
-                                        try {
-                                            status = apolloClient.query(ServerStatusQuery()).execute().data?.status?.toObj()
+                                        val message = try {
+                                            status = tarkovDevApi.serverStatus()
+                                            "Status updated."
+                                        } catch (e: CancellationException) {
+                                            throw e
                                         } catch (e: Exception) {
-                                            TODO("Not yet implemented")
+                                            e.printStackTrace()
+                                            "Could not update the status."
                                         }
+                                        Toast.makeText(this@ServerStatusActivity, message, Toast.LENGTH_SHORT).show()
                                     }
-                                    Toast.makeText(this@ServerStatusActivity, "Status updated.", Toast.LENGTH_SHORT).show()
                                 }) {
                                     Image(
                                         painter = painterResource(id = R.drawable.ic_baseline_refresh_24),

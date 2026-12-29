@@ -4,6 +4,7 @@ import androidx.room.Dao
 import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
+import androidx.room.Transaction
 import dev.cashire.hideout.tarkovapi.room.models.Craft
 import kotlinx.coroutines.flow.Flow
 
@@ -26,5 +27,12 @@ interface CraftDao {
     suspend fun insert(crafts: List<Craft>?)
 
     @Query("DELETE FROM crafts")
-    fun nukeTable()
+    suspend fun nukeTable()
+
+    /** Swaps the whole table at once, so crafts that left the game do not stay behind. */
+    @Transaction
+    suspend fun replaceAll(crafts: List<Craft>) {
+        nukeTable()
+        insertAll(crafts)
+    }
 }

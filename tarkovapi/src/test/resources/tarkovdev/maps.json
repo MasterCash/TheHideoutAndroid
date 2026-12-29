@@ -1,0 +1,150 @@
+{
+ "data": {
+  "maps": {
+   "56f40101d2720b2a4d8b45d6": {
+    "id": "56f40101d2720b2a4d8b45d6",
+    "name": "56f40101d2720b2a4d8b45d6 Name",
+    "players": "10-12",
+    "raidDuration": 35,
+    "bosses": [
+     {
+      "mob": "bossBully",
+      "spawnChance": 0.6,
+      "spawnLocations": [
+       {
+        "name": "ZoneDormitory",
+        "chance": 0.33
+       },
+       {
+        "name": "ZoneGasStation",
+        "chance": 0.33
+       },
+       {
+        "name": "ZoneScavBase",
+        "chance": 0.33
+       }
+      ],
+      "escorts": [
+       {
+        "amount": [
+         {
+          "chance": 0.25,
+          "count": 2
+         },
+         {
+          "chance": 0.25,
+          "count": 3
+         },
+         {
+          "chance": 0.5,
+          "count": 4
+         }
+        ],
+        "mob": "followerBully"
+       }
+      ]
+     },
+     {
+      "mob": "bossKnight",
+      "spawnChance": 0.2,
+      "spawnLocations": [
+       {
+        "name": "ZoneScavBase",
+        "chance": 1
+       }
+      ],
+      "escorts": [
+       {
+        "amount": [
+         {
+          "chance": 1,
+          "count": 1
+         }
+        ],
+        "mob": "followerBigPipe"
+       },
+       {
+        "amount": [
+         {
+          "chance": 1,
+          "count": 1
+         }
+        ],
+        "mob": "followerBirdEye"
+       }
+      ]
+     },
+     {
+      "mob": "bossPartisan",
+      "spawnChance": 0.25,
+      "spawnLocations": [],
+      "escorts": []
+     },
+     {
+      "mob": "sectantPriest",
+      "spawnChance": 0.2,
+      "spawnLocations": [
+       {
+        "name": "ZoneScavBase",
+        "chance": 1
+       }
+      ],
+      "escorts": [
+       {
+        "amount": [
+         {
+          "chance": 1,
+          "count": 4
+         }
+        ],
+        "mob": "sectantWarrior"
+       }
+      ]
+     },
+     {
+      "mob": "gifter",
+      "spawnChance": 1,
+      "spawnLocations": [],
+      "escorts": []
+     }
+    ]
+   },
+   "653e6760052c01c1c805532f": {
+    "id": "653e6760052c01c1c805532f",
+    "name": "653e6760052c01c1c805532f Name",
+    "players": "9-10",
+    "raidDuration": 30,
+    "bosses": []
+   }
+  },
+  "mobs": {
+   "bossBully": {
+    "name": "bossBully"
+   },
+   "bossKnight": {
+    "name": "bossKnight"
+   },
+   "bossPartisan": {
+    "name": "bossPartisan"
+   },
+   "followerBigPipe": {
+    "name": "followerBigPipe"
+   },
+   "followerBirdEye": {
+    "name": "followerBirdEye"
+   },
+   "followerBully": {
+    "name": "followerBully"
+   },
+   "gifter": {
+    "name": "gifter"
+   },
+   "sectantPriest": {
+    "name": "sectantPriest"
+   },
+   "sectantWarrior": {
+    "name": "sectantWarrior"
+   }
+  }
+ }
+}

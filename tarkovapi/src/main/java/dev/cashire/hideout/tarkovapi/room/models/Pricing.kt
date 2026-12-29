@@ -3,7 +3,6 @@ package dev.cashire.hideout.tarkovapi.room.models
 import android.text.format.DateUtils
 import com.apollographql.apollo3.mpp.currentTimeMillis
 import dev.cashire.hideout.tarkovapi.UserSettingsModel
-import dev.cashire.hideout.tarkovapi.fragment.ItemFragment
 import dev.cashire.hideout.tarkovapi.room.enums.ItemTypes
 import dev.cashire.hideout.tarkovapi.type.ItemType
 import dev.cashire.hideout.tarkovapi.utils.*
@@ -134,12 +133,19 @@ data class Pricing(
         val source: String?,
         var price: Int?,
         val requirements: List<Requirement>,
-        val currency: String?
+        val currency: String?,
+        /** The price in roubles at the game's own exchange rate, when the service sent one. */
+        val priceRUB: Int? = null
     ) : Serializable {
         data class Requirement(
             val type: String,
-            val value: Int?
+            val value: Int?,
+            /** The quest to complete, for the "questCompleted" type. */
+            val questId: String? = null
         ) : Serializable
+
+        fun requiredQuestId(): String? =
+            requirements.find { it.type == "questCompleted" }?.let { it.questId ?: it.value?.toString() }
 
         fun isQuestLocked(): Boolean {
             return requirements.any { it.type == "questCompleted" }
@@ -150,6 +156,7 @@ data class Pricing(
         }
 
         fun getPriceAsRoubles(): Int {
+            if (priceRUB != null) return priceRUB
             return if (currency == "USD") {
                 price?.fromDtoR()?.roundToInt() ?: 0
             } else if (currency == "EUR") {

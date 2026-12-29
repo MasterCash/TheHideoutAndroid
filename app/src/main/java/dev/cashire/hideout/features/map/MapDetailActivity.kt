@@ -19,9 +19,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.apollographql.apollo3.ApolloClient
+import dev.cashire.hideout.tarkovapi.api.TarkovDevApi
+import dev.cashire.hideout.tarkovapi.models.TarkovMap
 import dev.cashire.hideout.tarkovapi.MapEnums
-import dev.cashire.hideout.tarkovapi.MapsQuery
 import dev.cashire.hideout.tarkovapi.repository.TarkovRepo
 import dev.cashire.hideout.R
 import dev.cashire.hideout.ui.common.LoadingItem
@@ -40,7 +40,7 @@ class MapDetailActivity : AppCompatActivity() {
     lateinit var tarkovRepo: TarkovRepo
 
     @Inject
-    lateinit var apolloClient: ApolloClient
+    lateinit var tarkovDevApi: TarkovDevApi
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -49,18 +49,17 @@ class MapDetailActivity : AppCompatActivity() {
 
         setContent {
 
-            var mapData: MapsQuery.Map? by remember { mutableStateOf(null) }
+            var mapData: TarkovMap? by remember { mutableStateOf(null) }
 
             LaunchedEffect(key1 = "maps") {
                 try {
-                    val data = apolloClient.query(MapsQuery()).execute().data
-                    mapData = data?.maps?.find { it?.id == mapID }
+                    mapData = tarkovDevApi.maps().find { it.id == mapID }
                 } catch (e: Exception) {
                     e.printStackTrace()
                 }
             }
 
-            val icon = MapEnums.values().find { it.int.toString() == mapData?.tarkovDataId }?.icon ?: R.drawable.icons8_map_96
+            val icon = MapEnums.values().find { it.int == mapData?.number }?.icon ?: R.drawable.icons8_map_96
 
             HideoutTheme {
 
@@ -113,7 +112,7 @@ class MapDetailActivity : AppCompatActivity() {
                         }
                         item {
                             mapData?.bosses?.forEach { boss ->
-                                BossCard(boss!!)
+                                BossCard(boss)
                             }
                         }
                     }
@@ -123,7 +122,7 @@ class MapDetailActivity : AppCompatActivity() {
     }
 
     @Composable
-    private fun BossCard(boss: MapsQuery.Boss) {
+    private fun BossCard(boss: TarkovMap.Boss) {
         Card(
             backgroundColor = if (isSystemInDarkTheme()) Color(
                 0xFE1F1F1F
@@ -165,7 +164,7 @@ class MapDetailActivity : AppCompatActivity() {
                     )
                 }
                 boss.spawnLocations.forEach { location ->
-                    BasicStatRow(title = location?.name?.uppercase() ?: "", text = "${(location?.chance?.times(100))?.roundToInt()}%")
+                    BasicStatRow(title = location.name.uppercase(), text = "${(location.chance * 100).roundToInt()}%")
                 }
                 if (boss.escorts.isNotEmpty()) {
                     Divider(
@@ -183,10 +182,10 @@ class MapDetailActivity : AppCompatActivity() {
                     }
                     boss.escorts.forEach { escort ->
                         BasicStatRow(
-                            title = escort?.name?.uppercase() ?: "", text = "${
-                                escort?.amount?.joinToString(separator = " • ") {
-                                    val chance = (it?.chance?.times(100))?.roundToInt() ?: 100
-                                    "${it?.count}/${chance}%"
+                            title = escort.name.uppercase(), text = "${
+                                escort.amount.joinToString(separator = " • ") {
+                                    val chance = (it.chance * 100).roundToInt()
+                                    "${it.count}/${chance}%"
                                 }
                             }"
                         )
@@ -197,7 +196,7 @@ class MapDetailActivity : AppCompatActivity() {
     }
 
     @Composable
-    private fun BasicStatsCard(map: MapsQuery.Map) {
+    private fun BasicStatsCard(map: TarkovMap) {
         Card(
             backgroundColor = if (isSystemInDarkTheme()) Color(
                 0xFE1F1F1F

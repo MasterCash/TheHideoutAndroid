@@ -2,7 +2,6 @@ package dev.cashire.hideout.tarkovapi.room
 
 import androidx.room.TypeConverter
 import dev.cashire.hideout.tarkovapi.fragment.RepFragment
-import dev.cashire.hideout.tarkovapi.fragment.TraderFragment
 import dev.cashire.hideout.tarkovapi.room.enums.ItemTypes
 import dev.cashire.hideout.tarkovapi.room.models.*
 import dev.cashire.hideout.tarkovapi.type.ItemType

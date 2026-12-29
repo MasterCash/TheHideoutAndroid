@@ -48,4 +48,10 @@ enum class Maps(var id: String, var int: Int, var icon: Int) {
     RESERVE("Reserve", 6, R.drawable.icons8_knight_96),
     THELAB("Labs", 5, R.drawable.icons8_laboratory_96),
     LIGHTHOUSE("Lighthouse", 7, R.drawable.icons8_lighthouse_96),
+    STREETS("Streets of Tarkov", 8, R.drawable.icons8_map_96),
+    GROUND_ZERO("Ground Zero", 9, R.drawable.icons8_map_96),
+    LABYRINTH("The Labyrinth", 10, R.drawable.icons8_map_96),
+    TERMINAL("Terminal", 11, R.drawable.icons8_map_96),
+    ICEBREAKER("Icebreaker", 12, R.drawable.icons8_map_96),
+    END_OF_THE_LINE("End of the Line", 13, R.drawable.icons8_map_96),
 }

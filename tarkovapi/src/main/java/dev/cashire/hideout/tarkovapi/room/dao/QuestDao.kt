@@ -4,6 +4,7 @@ import androidx.room.Dao
 import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
+import androidx.room.Transaction
 import dev.cashire.hideout.tarkovapi.room.models.Quest
 import kotlinx.coroutines.flow.Flow
 
@@ -34,12 +35,16 @@ interface QuestDao {
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insert(crafts: List<Quest>?)
 
-    @Query("SELECT EXISTS (SELECT * FROM quests WHERE id IS '195' AND requirement LIKE '%' + :id + '%')")
-    fun isQuestRequiredForKappa(id: String): Flow<Int>
-
     @Query("SELECT COUNT (id) FROM quests")
     fun numOfQuests(): Flow<Int>
 
-    /* @Query("DELETE FROM quests")
-     fun nukeTable()*/
+    @Query("DELETE FROM quests")
+    suspend fun nukeTable()
+
+    /** Swaps the whole table at once, so quests that left the game do not stay behind. */
+    @Transaction
+    suspend fun replaceAll(quests: List<Quest>) {
+        nukeTable()
+        insertAll(quests)
+    }
 }

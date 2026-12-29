@@ -23,6 +23,9 @@
 
 -keep class dev.cashire.hideout.tarkovapi.models.** { *; }
 -keep class dev.cashire.hideout.tarkovapi.room.models.** { *; }
+# Filled in by Gson from the field names
+-keep class dev.cashire.hideout.tarkovapi.api.*Dto { *; }
+-keep class dev.cashire.hideout.tarkovapi.api.ApiResponse { *; }
 
 -keep @androidx.room.Entity class *
 

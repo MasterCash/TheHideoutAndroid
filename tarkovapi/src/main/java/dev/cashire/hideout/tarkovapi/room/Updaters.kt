@@ -2,147 +2,49 @@ package dev.cashire.hideout.tarkovapi.room
 
 import android.util.Log
 import androidx.work.ListenableWorker
-import com.apollographql.apollo3.ApolloClient
-import com.apollographql.apollo3.cache.normalized.FetchPolicy
-import com.apollographql.apollo3.cache.normalized.fetchPolicy
-import dev.cashire.hideout.tarkovapi.BartersQuery
-import dev.cashire.hideout.tarkovapi.CraftsQuery
-import dev.cashire.hideout.tarkovapi.ItemsByTypeQuery
-import dev.cashire.hideout.tarkovapi.QuestsQuery
+import dev.cashire.hideout.tarkovapi.api.TarkovDevApi
 import dev.cashire.hideout.tarkovapi.repository.TarkovRepo
 import dev.cashire.hideout.tarkovapi.room.models.Price
-import dev.cashire.hideout.tarkovapi.type.ItemType
-import dev.cashire.hideout.tarkovapi.utils.toBarter
-import dev.cashire.hideout.tarkovapi.utils.toCraft
-import dev.cashire.hideout.tarkovapi.utils.toPricing
-import dev.cashire.hideout.tarkovapi.utils.toQuest
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope
-import kotlin.system.measureTimeMillis
 
-class Updaters (
-    val tarkovRepo: TarkovRepo,
-    val apolloClient: ApolloClient
+/** Downloads prices, quests, crafts and barters and saves them in the local database. */
+class Updaters(
+    private val tarkovRepo: TarkovRepo,
+    private val api: TarkovDevApi
 ) {
-    suspend fun updateAll(): List<ListenableWorker.Result> {
-        return coroutineScope {
-            awaitAll(async {
-                updatePricing()
-            }, async {
-                populateQuests()
-            }, async {
-                populateCrafts()
-            }, async {
-                populateBarters()
-            })
-        }
-    }
+    /** One result per kind of data. Data that could not be loaded keeps what was saved before. */
+    suspend fun updateAll(): List<ListenableWorker.Result> = coroutineScope {
+        // Quests, crafts and barters all show item prices, so nothing can be updated without them.
+        val items = load("prices") { api.pricing().also { check(it.isNotEmpty()) } }
+            ?: return@coroutineScope listOf(ListenableWorker.Result.failure())
 
-     suspend fun updatePricing(): ListenableWorker.Result {
-
-        return try {
-            val itemDao = tarkovRepo.getItemDao()
-            val priceDao = tarkovRepo.getPriceDao()
-            val response = apolloClient.query(ItemsByTypeQuery(ItemType.any))
-                .fetchPolicy(FetchPolicy.NetworkOnly)
-                .execute()
-            val items = response.data?.items?.map { fragments ->
-                Log.d("Item", "${fragments?.itemFragment?.iconLink}")
-                fragments?.toPricing()
-            } ?: emptyList()
-
-            val ms = measureTimeMillis {
-                priceDao.insertAll(items.mapNotNull {
-                    Price(
-                        id = it!!.id,
-                        pricing = it,
-                        updated = it.updated ?: ""
-                    )
-                })
-            }
-
-            Log.d("Updater", "Updated ${items.count()} prices in $ms ms")
-
-            ListenableWorker.Result.success()
-
-        } catch (e: Exception) {
-            e.printStackTrace()
-
-            ListenableWorker.Result.failure()
-        }
-    }
-
-     suspend fun populateQuests(): ListenableWorker.Result {
-        return try {
-            val questDao = tarkovRepo.getQuestDao()
-            val response = apolloClient.query(QuestsQuery()).fetchPolicy(FetchPolicy.NetworkFirst).execute()
-            val quests = response.data?.quests?.map { quest ->
-                quest?.toQuest()
-            } ?: emptyList()
-
-            val ms = measureTimeMillis {
-                questDao.insertAll(quests.filterNotNull())
-            }
-
-            //Timber.d("Inserted ${quests.count()} quests in $ms ms")
-
-            return ListenableWorker.Result.success()
-        } catch (e: Exception) {
-            e.printStackTrace()
-
-            ListenableWorker.Result.failure()
-        }
-    }
-
-     suspend fun populateCrafts(): ListenableWorker.Result {
-        return try {
-            val craftDao = tarkovRepo.getCraftDao()
-            val response = apolloClient.query(CraftsQuery()).fetchPolicy(FetchPolicy.NetworkFirst).execute()
-            val crafts = response.data?.crafts?.map { craft ->
-                craft?.toCraft()
-            } ?: emptyList()
-
-            return if (crafts.isNotEmpty()) {
-                val ms = measureTimeMillis {
-                    craftDao.insertAll(crafts.filterNotNull())
+        awaitAll(
+            async {
+                update("prices") {
+                    tarkovRepo.getPriceDao().insertAll(items.values.map { Price(it.id, it, it.updated ?: "") })
                 }
-
-                //Timber.d("Inserted ${crafts.count()} crafts in $ms ms")
-
-                ListenableWorker.Result.success()
-            } else ListenableWorker.Result.failure()
-        }  catch (e: Exception) {
-            e.printStackTrace()
-
-            ListenableWorker.Result.failure()
-        }
+            },
+            async { update("quests") { tarkovRepo.getQuestDao().replaceAll(api.quests(items).notEmpty()) } },
+            async { update("crafts") { tarkovRepo.getCraftDao().replaceAll(api.crafts(items).notEmpty()) } },
+            async { update("barters") { tarkovRepo.getBarterDao().replaceAll(api.barters(items).notEmpty()) } }
+        )
     }
 
-     suspend fun populateBarters(): ListenableWorker.Result {
-        return try {
-            val barterDao = tarkovRepo.getBarterDao()
-            val response = apolloClient.query(BartersQuery()).fetchPolicy(FetchPolicy.NetworkFirst).execute()
-            val barters = response.data?.barters?.map { barter ->
-                barter?.toBarter()
-            } ?: emptyList()
+    /** An empty answer is a fault in the service, and must not wipe the saved data. */
+    private fun <T> List<T>.notEmpty(): List<T> = also { check(it.isNotEmpty()) { "tarkov.dev sent an empty list" } }
 
-            return if (barters.isNotEmpty()) {
-                //Timber.d("NUKING BARTER TABLE")
-                barterDao.nukeTable()
+    private suspend fun update(name: String, block: suspend () -> Unit): ListenableWorker.Result =
+        if (load(name) { block() } != null) ListenableWorker.Result.success() else ListenableWorker.Result.failure()
 
-                val ms = measureTimeMillis {
-                    barterDao.insertAll(barters.filterNotNull())
-                }
-
-                //Timber.d("Inserted ${barters.count()} barters in $ms ms")
-
-                ListenableWorker.Result.success()
-            } else ListenableWorker.Result.failure()
-        }  catch (e: Exception) {
-            e.printStackTrace()
-
-            ListenableWorker.Result.failure()
-        }
+    private suspend fun <T : Any> load(name: String, block: suspend () -> T): T? = try {
+        block()
+    } catch (e: CancellationException) {
+        throw e
+    } catch (e: Exception) {
+        Log.e("Updater", "Could not update $name", e)
+        null
     }
 }

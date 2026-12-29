@@ -4,7 +4,6 @@ import android.text.format.DateUtils
 import androidx.annotation.DrawableRes
 import androidx.compose.ui.graphics.Color
 import dev.cashire.hideout.tarkovapi.R
-import dev.cashire.hideout.tarkovapi.ServerStatusQuery
 import java.text.SimpleDateFormat
 import java.util.*
 
@@ -143,29 +142,4 @@ data class ServerStatus(
     fun isDegraded(): Boolean {
         return generalStatus?.status != 0
     }
-}
-
-fun ServerStatusQuery.Status.toObj(): ServerStatus {
-    return ServerStatus(
-        generalStatus = ServerStatus.GeneralStatus(
-            this.generalStatus?.message,
-            this.generalStatus?.name,
-            this.generalStatus?.status
-        ),
-        currentStatuses = this.currentStatuses?.map {
-            ServerStatus.CurrentStatuses(
-                it?.message,
-                it?.name,
-                it?.status
-            )
-        },
-        messages = this.messages?.map {
-            ServerStatus.Message(
-                it?.content,
-                it?.solveTime,
-                it?.time,
-                it?.type
-            )
-        }
-    )
 }

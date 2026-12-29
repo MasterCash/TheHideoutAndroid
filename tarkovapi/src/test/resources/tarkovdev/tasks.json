@@ -1,0 +1,772 @@
+{
+ "data": {
+  "tasks": {
+   "5936d90786f7742b1420ba5b": {
+    "id": "5936d90786f7742b1420ba5b",
+    "name": "5936d90786f7742b1420ba5b name",
+    "trader": "54cb50c76803fa8b248b4571",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Debut",
+    "minPlayerLevel": 0,
+    "experience": 3000,
+    "factionName": "Any",
+    "kappaRequired": false,
+    "taskRequirements": [],
+    "neededKeys": [],
+    "objectives": [
+     {
+      "id": "5967379186f77463860dadd6",
+      "type": "shoot",
+      "description": "5967379186f77463860dadd6",
+      "count": 5,
+      "maps": [
+       "653e6760052c01c1c805532f",
+       "65b8d6f5cdde2479cb2a3125",
+       "5704e3c2d2720bac5b8b4567",
+       "5714dbc024597771384a510d",
+       "56f40101d2720b2a4d8b45d6"
+      ],
+      "targetNames": [
+       "assaultGroup",
+       "Savage",
+       "Marksman"
+      ]
+     }
+    ]
+   },
+   "5a68663e86f774501078f78a": {
+    "id": "5a68663e86f774501078f78a",
+    "name": "5a68663e86f774501078f78a name",
+    "trader": "54cb57776803fa99248b456e",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Health_Care_Privacy_-_Part_2",
+    "minPlayerLevel": 5,
+    "experience": 10000,
+    "factionName": "Any",
+    "kappaRequired": false,
+    "taskRequirements": [
+     {
+      "task": "5a68661a86f774500f48afb0",
+      "status": [
+       "complete"
+      ]
+     }
+    ],
+    "neededKeys": [
+     {
+      "map": "5704e554d2720bac5b8b456e",
+      "keys": [
+       "5a13f46386f7741dd7384b04"
+      ]
+     }
+    ],
+    "objectives": [
+     {
+      "id": "5a68760f86f7743cc55d8709",
+      "type": "findQuestItem",
+      "description": "5a68760f86f7743cc55d8709",
+      "count": 1,
+      "maps": [
+       "5704e554d2720bac5b8b456e"
+      ],
+      "questItem": "5a6860d886f77411cd3a9e47"
+     },
+     {
+      "id": "5a68763786f77474c33a40a1",
+      "type": "giveQuestItem",
+      "description": "5a68763786f77474c33a40a1",
+      "count": 1,
+      "maps": [],
+      "questItem": "5a6860d886f77411cd3a9e47"
+     },
+     {
+      "id": "5a68764c86f77474c4269f3c",
+      "type": "extract",
+      "description": "5a68764c86f77474c4269f3c",
+      "count": 1,
+      "maps": [
+       "5704e554d2720bac5b8b456e"
+      ]
+     }
+    ]
+   },
+   "639136df4b15ca31f76bc31f": {
+    "id": "639136df4b15ca31f76bc31f",
+    "name": "639136df4b15ca31f76bc31f name",
+    "trader": "5c0647fdd443bc2504c2d371",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/The_Huntsman_Path_-_Administrator",
+    "minPlayerLevel": 17,
+    "experience": 28000,
+    "factionName": "BEAR",
+    "kappaRequired": false,
+    "taskRequirements": [],
+    "neededKeys": [],
+    "objectives": [
+     {
+      "id": "63aaccae87413d64ae079631",
+      "type": "useItem",
+      "description": "63aaccae87413d64ae079631",
+      "count": 1,
+      "maps": [
+       "5704e5fad2720bc05b8b4567"
+      ]
+     },
+     {
+      "id": "639285879444fb141f4e6f25",
+      "type": "shoot",
+      "description": "639285879444fb141f4e6f25",
+      "count": 6,
+      "maps": [
+       "5704e5fad2720bc05b8b4567"
+      ],
+      "targetNames": [
+       "Any"
+      ]
+     }
+    ]
+   },
+   "597a160786f77477531d39d2": {
+    "id": "597a160786f77477531d39d2",
+    "name": "597a160786f77477531d39d2 name",
+    "trader": "54cb57776803fa99248b456e",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Out_of_Curiosity",
+    "minPlayerLevel": 9,
+    "experience": 10000,
+    "factionName": "Any",
+    "kappaRequired": false,
+    "taskRequirements": [
+     {
+      "task": "597a0f5686f774273b74f676",
+      "status": [
+       "active"
+      ]
+     }
+    ],
+    "neededKeys": [],
+    "objectives": [
+     {
+      "id": "5a3fc1f286f7744ccc15d643",
+      "type": "visit",
+      "description": "5a3fc1f286f7744ccc15d643",
+      "maps": [
+       "56f40101d2720b2a4d8b45d6"
+      ]
+     },
+     {
+      "id": "5998366886f77455853b2d9f",
+      "type": "mark",
+      "description": "5998366886f77455853b2d9f",
+      "count": 1,
+      "maps": [
+       "56f40101d2720b2a4d8b45d6"
+      ],
+      "markerItem": "5991b51486f77447b112d44f"
+     }
+    ]
+   },
+   "59675d6c86f7740a842fc482": {
+    "id": "59675d6c86f7740a842fc482",
+    "name": "59675d6c86f7740a842fc482 name",
+    "trader": "54cb50c76803fa8b248b4571",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Ice_Cream_Cones",
+    "minPlayerLevel": 6,
+    "experience": 10000,
+    "factionName": "Any",
+    "kappaRequired": false,
+    "taskRequirements": [],
+    "neededKeys": [],
+    "objectives": [
+     {
+      "id": "5968ed3186f77420d2328013",
+      "type": "findItem",
+      "description": "5968ed3186f77420d2328013",
+      "count": 3,
+      "foundInRaid": true,
+      "maps": [],
+      "items": [
+       "55d482194bdc2d1d4e8b456b"
+      ]
+     },
+     {
+      "id": "5967938c86f77468cf5f9f54",
+      "type": "findItem",
+      "description": "5967938c86f77468cf5f9f54",
+      "count": 1,
+      "foundInRaid": false,
+      "maps": [],
+      "items": [
+       "591afe0186f77431bd616a11"
+      ]
+     },
+     {
+      "id": "5a3fbe3a86f77414422e0d9b",
+      "type": "visit",
+      "description": "5a3fbe3a86f77414422e0d9b",
+      "maps": [
+       "5704e3c2d2720bac5b8b4567"
+      ]
+     },
+     {
+      "id": "59675e1d86f77414b07f137d",
+      "type": "giveItem",
+      "description": "59675e1d86f77414b07f137d",
+      "count": 3,
+      "foundInRaid": true,
+      "items": [
+       "55d482194bdc2d1d4e8b456b"
+      ]
+     }
+    ]
+   },
+   "657315ddab5a49b71f098853": {
+    "id": "657315ddab5a49b71f098853",
+    "name": "657315ddab5a49b71f098853 name",
+    "trader": "54cb57776803fa99248b456e",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/First_in_Line",
+    "minPlayerLevel": 1,
+    "experience": 3000,
+    "factionName": "Any",
+    "kappaRequired": false,
+    "taskRequirements": [],
+    "neededKeys": [],
+    "objectives": [
+     {
+      "id": "65732ac3c67dcd96adffa3c7",
+      "type": "visit",
+      "description": "65732ac3c67dcd96adffa3c7",
+      "maps": [
+       "653e6760052c01c1c805532f",
+       "65b8d6f5cdde2479cb2a3125"
+      ]
+     },
+     {
+      "id": "65817bf31404f3565aef9fec",
+      "type": "giveItem",
+      "description": "65817bf31404f3565aef9fec",
+      "count": 3,
+      "foundInRaid": true,
+      "items": [
+       "590c695186f7741e566b64a2",
+       "5751a89d24597722aa0e8db0",
+       "5af0548586f7743a532b7e99",
+       "544fb3f34bdc2d03748b456a",
+       "544fb37f4bdc2dee738b4567",
+       "5755383e24597772cb798966",
+       "590c657e86f77412b013051d",
+       "60098ad7c2240c0fe85c570a",
+       "590c661e86f7741e566b646a",
+       "590c678286f77426c9660122",
+       "5755356824597772cb798962",
+       "544fb45d4bdc2dee738b4568",
+       "544fb25a4bdc2dfb738b4567",
+       "5751a25924597722c463c472",
+       "5d02778e86f774203e7dedbe",
+       "5af0454c86f7746bf20992e8",
+       "60098af40accd37ef2175f27",
+       "5e831507ea0a7c419c2f9bd9",
+       "5e8488fa988a8701445df1e4",
+       "544fb3364bdc2d34748b456a",
+       "5d02797c86f774203f38e30a",
+       "5ed515c8d380ab312177c0fa",
+       "5ed515f6915ec335206e4152",
+       "5c10c8fd86f7743d7d706df3",
+       "5ed515e03a40a50460332579",
+       "5ed51652f6c34d2cc26336a1",
+       "5ed5160a87bb8443d10680b5",
+       "5ed5166ad380ab312177c100",
+       "637b60c3b7afa97bfc3d7001",
+       "5ed515ece452db0eb56fc028",
+       "637b6179104668754b72f8f5",
+       "637b6251104668754b72f8f9",
+       "5c0e530286f7747fa1419862",
+       "637b612fb7afa97bfc3d7005",
+       "5c0e531286f7747fa54205c2",
+       "5c0e531d86f7747fa23f4d42",
+       "5fca13ca637ee0341a484f46",
+       "637b620db7afa97bfc3d7009",
+       "5c0e533786f7747fa23f4d47",
+       "5c0e534186f7747fa1419867",
+       "5fca138c2a7b221b2852a5c6",
+       "5c052e6986f7746b207bc3c9",
+       "5c0530ee86f774697952d952",
+       "6389c6c7dbfd5e4b95197e68",
+       "5b4335ba86f7744d2837a264",
+       "5af0534a86f7743b6f354284",
+       "59e361e886f774176c10a2a5",
+       "59e3606886f77417674759a5",
+       "5d1b3a5d86f774252167ba22",
+       "5d1b3f2d86f774253763b735",
+       "62a0a043cf4a99369e2624a5",
+       "619cc01e0a7c3a1a2731940c"
+      ]
+     }
+    ]
+   },
+   "5ac3479086f7742880308199": {
+    "id": "5ac3479086f7742880308199",
+    "name": "5ac3479086f7742880308199 name",
+    "trader": "5a7c2eca46aef81a7ca2145d",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Insider",
+    "minPlayerLevel": 12,
+    "experience": 6700,
+    "factionName": "Any",
+    "kappaRequired": false,
+    "taskRequirements": [
+     {
+      "task": "5ac3467986f7741d6224abc2",
+      "status": [
+       "complete"
+      ]
+     },
+     {
+      "task": "5ac2428686f77412450b42bf",
+      "status": [
+       "complete"
+      ]
+     }
+    ],
+    "neededKeys": [],
+    "objectives": [
+     {
+      "id": "5dbadfd186f77449467d1482",
+      "type": "traderLevel",
+      "description": "5dbadfd186f77449467d1482",
+      "level": 3,
+      "trader": "54cb50c76803fa8b248b4571"
+     }
+    ]
+   },
+   "5ac346e886f7741d6118b99b": {
+    "id": "5ac346e886f7741d6118b99b",
+    "name": "5ac346e886f7741d6118b99b name",
+    "trader": "5a7c2eca46aef81a7ca2145d",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Signal_-_Part_4",
+    "minPlayerLevel": 15,
+    "experience": 8600,
+    "factionName": "Any",
+    "kappaRequired": false,
+    "taskRequirements": [
+     {
+      "task": "5ac346cf86f7741d63233a02",
+      "status": [
+       "complete"
+      ]
+     }
+    ],
+    "neededKeys": [],
+    "objectives": [
+     {
+      "id": "5ac5eb3286f7746e7a509a09",
+      "type": "skill",
+      "description": "5ac5eb3286f7746e7a509a09",
+      "maps": [],
+      "skill": "Attention",
+      "level": 8
+     }
+    ]
+   },
+   "6a764462e432ba0a190a7fe9": {
+    "id": "6a764462e432ba0a190a7fe9",
+    "name": "6a764462e432ba0a190a7fe9 name",
+    "trader": "5935c25fb3acc3127c3d8cd9",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Ease_the_Move",
+    "minPlayerLevel": 7,
+    "experience": 20000,
+    "factionName": "Any",
+    "kappaRequired": false,
+    "taskRequirements": [
+     {
+      "task": "6a763f35ce9a947b4d0918b6",
+      "status": [
+       "complete"
+      ]
+     }
+    ],
+    "objectives": [
+     {
+      "id": "6a7644d7cd5859d2bae67b94",
+      "type": "mark",
+      "description": "6a7644d7cd5859d2bae67b94",
+      "count": 1,
+      "maps": [
+       "5704e4dad2720bb55b8b4567"
+      ],
+      "items": [
+       "5991b51486f77447b112d44f"
+      ],
+      "markerItem": "5991b51486f77447b112d44f"
+     },
+     {
+      "id": "6a7644e7e4bd2d87892d3cfb",
+      "type": "mark",
+      "description": "6a7644e7e4bd2d87892d3cfb",
+      "count": 1,
+      "maps": [
+       "5704e4dad2720bb55b8b4567"
+      ],
+      "items": [
+       "5991b51486f77447b112d44f"
+      ],
+      "markerItem": "5991b51486f77447b112d44f"
+     },
+     {
+      "id": "6a7644f49281c8eb4d773659",
+      "type": "mark",
+      "description": "6a7644f49281c8eb4d773659",
+      "count": 1,
+      "maps": [
+       "5704e4dad2720bb55b8b4567"
+      ],
+      "items": [
+       "5991b51486f77447b112d44f"
+      ],
+      "markerItem": "5991b51486f77447b112d44f"
+     }
+    ]
+   },
+   "657315e4a6af4ab4b50f3459": {
+    "id": "657315e4a6af4ab4b50f3459",
+    "name": "657315e4a6af4ab4b50f3459 name",
+    "trader": "5a7c2eca46aef81a7ca2145d",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Saving_the_Mole",
+    "minPlayerLevel": 1,
+    "experience": 3000,
+    "factionName": "Any",
+    "kappaRequired": false,
+    "taskRequirements": [],
+    "neededKeys": [],
+    "objectives": [
+     {
+      "id": "6575a64d3fc09bdfb38b713d",
+      "type": "visit",
+      "description": "6575a64d3fc09bdfb38b713d",
+      "maps": [
+       "653e6760052c01c1c805532f",
+       "65b8d6f5cdde2479cb2a3125"
+      ]
+     },
+     {
+      "id": "6575a524a39d2be74e620546",
+      "type": "visit",
+      "description": "6575a524a39d2be74e620546",
+      "maps": [
+       "653e6760052c01c1c805532f",
+       "65b8d6f5cdde2479cb2a3125"
+      ]
+     },
+     {
+      "id": "6575a62a62028c6d5cb43cb7",
+      "type": "visit",
+      "description": "6575a62a62028c6d5cb43cb7",
+      "maps": [
+       "653e6760052c01c1c805532f",
+       "65b8d6f5cdde2479cb2a3125"
+      ]
+     },
+     {
+      "id": "65817fbbb454159976c91917",
+      "type": "findQuestItem",
+      "description": "65817fbbb454159976c91917",
+      "count": 1,
+      "maps": [
+       "653e6760052c01c1c805532f",
+       "65b8d6f5cdde2479cb2a3125"
+      ],
+      "questItem": "6575a6ca8778e96ded05a802"
+     },
+     {
+      "id": "65817fc99a039ed2e97896e4",
+      "type": "giveQuestItem",
+      "description": "65817fc99a039ed2e97896e4",
+      "count": 1,
+      "maps": [],
+      "questItem": "6575a6ca8778e96ded05a802"
+     }
+    ]
+   },
+   "5a68661a86f774500f48afb0": {
+    "id": "5a68661a86f774500f48afb0",
+    "name": "5a68661a86f774500f48afb0 name",
+    "trader": "54cb57776803fa99248b456e",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Health_Care_Privacy_-_Part_1",
+    "minPlayerLevel": 0,
+    "experience": 3000,
+    "factionName": "Any",
+    "kappaRequired": false,
+    "taskRequirements": [],
+    "neededKeys": [],
+    "objectives": [
+     {
+      "id": "5a6873bc86f7741f8d4589a3",
+      "type": "mark",
+      "description": "5a6873bc86f7741f8d4589a3",
+      "count": 1,
+      "maps": [
+       "5704e554d2720bac5b8b456e"
+      ],
+      "markerItem": "5991b51486f77447b112d44f"
+     },
+     {
+      "id": "5a6873d786f7743ad1151d6e",
+      "type": "mark",
+      "description": "5a6873d786f7743ad1151d6e",
+      "count": 1,
+      "maps": [
+       "5704e554d2720bac5b8b456e"
+      ],
+      "markerItem": "5991b51486f77447b112d44f"
+     },
+     {
+      "id": "5a6873ec86f7743cc55d8622",
+      "type": "mark",
+      "description": "5a6873ec86f7743cc55d8622",
+      "count": 1,
+      "maps": [
+       "5704e554d2720bac5b8b456e"
+      ],
+      "markerItem": "5991b51486f77447b112d44f"
+     },
+     {
+      "id": "6a6072ab2b1e6883ea9d9311",
+      "type": "mark",
+      "description": "6a6072ab2b1e6883ea9d9311",
+      "count": 1,
+      "maps": [
+       "5704e554d2720bac5b8b456e"
+      ],
+      "markerItem": "5991b51486f77447b112d44f"
+     }
+    ]
+   },
+   "597a0f5686f774273b74f676": {
+    "id": "597a0f5686f774273b74f676",
+    "name": "597a0f5686f774273b74f676 name",
+    "trader": "58330581ace78e27b8b10cee",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Chemical_-_Part_4",
+    "minPlayerLevel": 9,
+    "experience": 10000,
+    "factionName": "Any",
+    "kappaRequired": false,
+    "taskRequirements": [
+     {
+      "task": "597a0e5786f77426d66c0636",
+      "status": [
+       "complete"
+      ]
+     }
+    ],
+    "neededKeys": [],
+    "objectives": [
+     {
+      "id": "5a3fbc9586f77459d52a16c4",
+      "type": "visit",
+      "description": "5a3fbc9586f77459d52a16c4",
+      "maps": [
+       "56f40101d2720b2a4d8b45d6"
+      ]
+     },
+     {
+      "id": "59b242ea86f7741e6e0e7a86",
+      "type": "mark",
+      "description": "59b242ea86f7741e6e0e7a86",
+      "count": 1,
+      "maps": [
+       "56f40101d2720b2a4d8b45d6"
+      ],
+      "markerItem": "5991b51486f77447b112d44f"
+     }
+    ]
+   },
+   "5ac3467986f7741d6224abc2": {
+    "id": "5ac3467986f7741d6224abc2",
+    "name": "5ac3467986f7741d6224abc2 name",
+    "trader": "5a7c2eca46aef81a7ca2145d",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Ill-Wisher",
+    "minPlayerLevel": 0,
+    "experience": 10000,
+    "factionName": "Any",
+    "kappaRequired": false,
+    "taskRequirements": [],
+    "neededKeys": [],
+    "objectives": [
+     {
+      "id": "5ac5e0fa86f77431c305d243",
+      "type": "visit",
+      "description": "5ac5e0fa86f77431c305d243",
+      "maps": [
+       "5704e554d2720bac5b8b456e"
+      ]
+     },
+     {
+      "id": "6a61fc7472fae1c698d421eb",
+      "type": "mark",
+      "description": "6a61fc7472fae1c698d421eb",
+      "count": 1,
+      "maps": [
+       "5704e554d2720bac5b8b456e"
+      ],
+      "markerItem": "5ac78a9b86f7741cca0bbd8d"
+     },
+     {
+      "id": "5ac5e13586f7746074388f93",
+      "type": "visit",
+      "description": "5ac5e13586f7746074388f93",
+      "maps": [
+       "5704e554d2720bac5b8b456e"
+      ]
+     },
+     {
+      "id": "6a61fc76ed2d982d9dea238d",
+      "type": "mark",
+      "description": "6a61fc76ed2d982d9dea238d",
+      "count": 1,
+      "maps": [
+       "5704e554d2720bac5b8b456e"
+      ],
+      "markerItem": "5ac78a9b86f7741cca0bbd8d"
+     }
+    ]
+   },
+   "5ac2428686f77412450b42bf": {
+    "id": "5ac2428686f77412450b42bf",
+    "name": "5ac2428686f77412450b42bf name",
+    "trader": "5a7c2eca46aef81a7ca2145d",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Gunsmith_-_HK_MP5",
+    "minPlayerLevel": 0,
+    "experience": 3000,
+    "factionName": "Any",
+    "kappaRequired": false,
+    "taskRequirements": [],
+    "neededKeys": [],
+    "objectives": [
+     {
+      "id": "5accde3686f7740cea1b7ec2",
+      "type": "buildWeapon",
+      "description": "5accde3686f7740cea1b7ec2",
+      "count": 1,
+      "maps": [],
+      "item": "5926bb2186f7744b1c6c6e60"
+     }
+    ]
+   },
+   "5ac346cf86f7741d63233a02": {
+    "id": "5ac346cf86f7741d63233a02",
+    "name": "5ac346cf86f7741d63233a02 name",
+    "trader": "5a7c2eca46aef81a7ca2145d",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Signal_-_Part_3",
+    "minPlayerLevel": 15,
+    "experience": 8500,
+    "factionName": "Any",
+    "kappaRequired": false,
+    "taskRequirements": [
+     {
+      "task": "5ac346a886f7744e1b083d67",
+      "status": [
+       "complete"
+      ]
+     }
+    ],
+    "neededKeys": [],
+    "objectives": [
+     {
+      "id": "5ac7a7bf86f774132252a524",
+      "type": "mark",
+      "description": "5ac7a7bf86f774132252a524",
+      "count": 1,
+      "maps": [
+       "5704e554d2720bac5b8b456e"
+      ],
+      "markerItem": "5ac78a9b86f7741cca0bbd8d"
+     },
+     {
+      "id": "5ac7a83b86f774665012340b",
+      "type": "mark",
+      "description": "5ac7a83b86f774665012340b",
+      "count": 1,
+      "maps": [
+       "5704e554d2720bac5b8b456e"
+      ],
+      "markerItem": "5ac78a9b86f7741cca0bbd8d"
+     },
+     {
+      "id": "5ac7a8d386f7741321499e3c",
+      "type": "mark",
+      "description": "5ac7a8d386f7741321499e3c",
+      "count": 1,
+      "maps": [
+       "5704e554d2720bac5b8b456e"
+      ],
+      "markerItem": "5ac78a9b86f7741cca0bbd8d"
+     }
+    ]
+   },
+   "6a763f35ce9a947b4d0918b6": {
+    "id": "6a763f35ce9a947b4d0918b6",
+    "name": "6a763f35ce9a947b4d0918b6 name",
+    "trader": "58330581ace78e27b8b10cee",
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Scope_the_Clearing",
+    "minPlayerLevel": 7,
+    "experience": 15000,
+    "factionName": "Any",
+    "kappaRequired": false,
+    "taskRequirements": [
+     {
+      "task": "6a763df2161e4b45b1015663",
+      "status": [
+       "complete"
+      ]
+     }
+    ],
+    "objectives": [
+     {
+      "id": "6a763f75f576e81b8e6b8f67",
+      "type": "plantItem",
+      "description": "6a763f75f576e81b8e6b8f67",
+      "count": 1,
+      "foundInRaid": false,
+      "maps": [
+       "5704e4dad2720bb55b8b4567"
+      ],
+      "items": [
+       "5b4391a586f7745321235ab2"
+      ]
+     },
+     {
+      "id": "6a763f7f1ededcaf200ca692",
+      "type": "plantItem",
+      "description": "6a763f7f1ededcaf200ca692",
+      "count": 1,
+      "foundInRaid": false,
+      "maps": [
+       "5704e4dad2720bb55b8b4567"
+      ],
+      "items": [
+       "5b4391a586f7745321235ab2"
+      ]
+     },
+     {
+      "id": "6a763f8ad239ab959b01b406",
+      "type": "plantItem",
+      "description": "6a763f8ad239ab959b01b406",
+      "count": 1,
+      "foundInRaid": false,
+      "maps": [
+       "5704e4dad2720bb55b8b4567"
+      ],
+      "items": [
+       "5b4391a586f7745321235ab2"
+      ]
+     }
+    ]
+   }
+  },
+  "questItems": {
+   "5a6860d886f77411cd3a9e47": {
+    "id": "5a6860d886f77411cd3a9e47",
+    "name": "5a6860d886f77411cd3a9e47 Name"
+   },
+   "6575a6ca8778e96ded05a802": {
+    "id": "6575a6ca8778e96ded05a802",
+    "name": "6575a6ca8778e96ded05a802 Name"
+   }
+  }
+ }
+}

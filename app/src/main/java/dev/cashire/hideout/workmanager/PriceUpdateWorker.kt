@@ -7,7 +7,7 @@ import android.content.Intent
 import androidx.work.CoroutineWorker
 import androidx.work.WorkerParameters
 import androidx.work.workDataOf
-import com.apollographql.apollo3.ApolloClient
+import dev.cashire.hideout.tarkovapi.api.TarkovDevApi
 import dev.cashire.hideout.tarkovapi.repository.TarkovRepo
 import dev.cashire.hideout.tarkovapi.room.Updaters
 import dev.cashire.hideout.widgets.SinglePriceWidget
@@ -20,7 +20,7 @@ import timber.log.Timber
 
 class PriceUpdateWorker @AssistedInject constructor(
     val tarkovRepo: TarkovRepo,
-    val apolloClient: ApolloClient,
+    val tarkovDevApi: TarkovDevApi,
     @Assisted private val appContext: Context,
     @Assisted private val workerParameters: WorkerParameters
 ): CoroutineWorker(appContext, workerParameters) {
@@ -28,7 +28,7 @@ class PriceUpdateWorker @AssistedInject constructor(
         Timber.d("RUNNING!")
         val preferences = appContext.getSharedPreferences("tarkov", Context.MODE_PRIVATE)
 
-        val updateAll = Updaters(tarkovRepo, apolloClient).updateAll()
+        val updateAll = Updaters(tarkovRepo, tarkovDevApi).updateAll()
 
         preferences.edit().putLong("lastPriceUpdate", System.currentTimeMillis()).apply()
 

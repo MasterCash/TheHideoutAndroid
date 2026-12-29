@@ -30,7 +30,6 @@ import com.afollestad.materialdialogs.input.input
 import com.afollestad.materialdialogs.list.listItems
 import dev.cashire.hideout.tarkovapi.room.models.Item
 import dev.cashire.hideout.tarkovapi.room.models.Pricing
-import dev.cashire.hideout.tarkovapi.type.ItemSourceName
 import dev.cashire.hideout.tarkovapi.utils.asCurrency
 import dev.cashire.hideout.tarkovapi.utils.getTraderLevel
 import dev.cashire.hideout.tarkovapi.utils.sourceTitle
@@ -233,21 +232,13 @@ private fun ShoppingFleaItem(
                     ) {
                         val cheapest = item.pricing?.getCheapestBuyRequirements()
                         Text(
-                            text = if (cheapest?.source == ItemSourceName.peacekeeper.rawValue) {
-                                (cheapest.price?.times(quantity))?.asCurrency("D")
-                            } else {
-                                (cheapest?.price?.times(quantity))?.asCurrency()
-                            } ?: "",
+                            text = (cheapest?.price?.times(quantity))?.asCurrency(cheapest.currency ?: "R") ?: "",
                             style = MaterialTheme.typography.h6,
                             fontSize = 15.sp
                         )
                         CompositionLocalProvider(LocalContentAlpha provides ContentAlpha.medium) {
                             Text(
-                                text = if (cheapest?.source == ItemSourceName.peacekeeper.rawValue) {
-                                    "${cheapest.price?.asCurrency("D")}/each"
-                                } else {
-                                    "${cheapest?.price?.asCurrency()}/each"
-                                },
+                                text = "${cheapest?.getPriceAsCurrency()}/each",
                                 style = MaterialTheme.typography.caption,
                                 fontSize = 10.sp
                             )
@@ -294,11 +285,7 @@ private fun ShoppingFleaItem(
                     )
                     Spacer(modifier = Modifier.weight(1f))
                     Text(
-                        text = if (buy?.source == ItemSourceName.peacekeeper.rawValue) {
-                            buy.price?.asCurrency("D") ?: ""
-                        } else {
-                            buy?.price?.asCurrency() ?: ""
-                        },
+                        text = buy?.getPriceAsCurrency() ?: "",
                         style = MaterialTheme.typography.body1,
                         fontSize = 12.sp,
                         fontWeight = FontWeight.Bold

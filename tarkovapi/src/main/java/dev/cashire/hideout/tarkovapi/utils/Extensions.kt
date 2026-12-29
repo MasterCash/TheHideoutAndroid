@@ -90,7 +90,8 @@ fun String.sourceTitle(): String {
         "mechanic" -> "Mechanic"
         "ragman" -> "Ragman"
         "jaeger" -> "Jaeger"
-        else -> "Flea Market"
+        "fleaMarket" -> "Flea Market"
+        else -> split("-").joinToString(" ") { word -> word.replaceFirstChar { it.uppercase() } }
     }
 }
 

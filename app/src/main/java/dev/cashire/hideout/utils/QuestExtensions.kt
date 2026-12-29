@@ -41,7 +41,7 @@ fun Quest.isLocked(userData: FSUser?): Boolean {
         } else {
             requirement?.quests?.any { l1 ->
                 l1?.all {
-                    completedQuests?.contains(it.toString()) == false
+                    completedQuests?.contains(it) == false
                 } == true
             } == true
         }
@@ -60,7 +60,7 @@ fun Quest.isAvailable(userData: FSUser?): Boolean {
             if (userData?.playerLevel ?: 71 >= requirement?.level ?: 0) {
                 requirement?.quests?.all { l1 ->
                     l1?.any {
-                        completedQuests?.contains(it.toString()) == true
+                        completedQuests?.contains(it) == true
                     } == true
                 } == true
             } else {
@@ -69,6 +69,13 @@ fun Quest.isAvailable(userData: FSUser?): Boolean {
         }
     }
 }
+
+/** The quest giver's name. Some quest givers, such as Ref, are not in [Traders]. */
+fun Quest.traderName(): String = giver?.name ?: trader().id
+
+/** A picture of the quest giver, for an image painter. */
+fun Quest.traderImage(): Any =
+    Traders.values().find { it.bsgID == giver?.id }?.icon ?: "https://assets.tarkov.dev/${giver?.id}.webp"
 
 fun Quest.trader(): Traders {
     return Traders.values().find { it.bsgID == this.giver?.id } ?: Traders.PRAPOR

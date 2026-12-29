@@ -1,0 +1,1278 @@
+{
+ "data": {
+  "items": {
+   "54491c4f4bdc2db1078b4568": {
+    "id": "54491c4f4bdc2db1078b4568",
+    "name": "54491c4f4bdc2db1078b4568 Name",
+    "shortName": "54491c4f4bdc2db1078b4568 ShortName",
+    "updated": "2026-12-28T23:48:03.000Z",
+    "width": 3,
+    "height": 1,
+    "types": [
+     "gun",
+     "wearable"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/MP-133_12ga_pump-action_shotgun",
+    "iconLink": "https://assets.tarkov.dev/54491c4f4bdc2db1078b4568-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/54491c4f4bdc2db1078b4568-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/54491c4f4bdc2db1078b4568-image.webp",
+    "basePrice": 14443,
+    "avg24hPrice": 31701,
+    "lastLowPrice": 25000,
+    "changeLast48h": -2587,
+    "low24hPrice": 21000,
+    "high24hPrice": 35555,
+    "minLevelForFlea": 0,
+    "containsItems": [
+     {
+      "item": "55d4491a4bdc2d882f8b456e",
+      "count": 1,
+      "attributes": {}
+     },
+     {
+      "item": "55d45d3f4bdc2d972f8b456c",
+      "count": 1,
+      "attributes": {}
+     },
+     {
+      "item": "55d484b44bdc2d1d4e8b456d",
+      "count": 1,
+      "attributes": {}
+     },
+     {
+      "item": "56083cba4bdc2de22e8b456f",
+      "count": 1,
+      "attributes": {}
+     }
+    ],
+    "buyFromTrader": [],
+    "sellToTrader": [
+     {
+      "trader": "54cb50c76803fa8b248b4571",
+      "price": 5921,
+      "priceRUB": 5921,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "579dc571d53a0658a154fbec",
+      "price": 3610,
+      "priceRUB": 3610,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "5935c25fb3acc3127c3d8cd9",
+      "price": 47,
+      "priceRUB": 5921,
+      "currency": "EUR",
+      "currencyItem": "569668774bdc2da2298b4568"
+     },
+     {
+      "trader": "5a7c2eca46aef81a7ca2145d",
+      "price": 6354,
+      "priceRUB": 6354,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "6617beeaa9cfa777ca915b7c",
+      "price": 5777,
+      "priceRUB": 5777,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     }
+    ]
+   },
+   "544a11ac4bdc2d470e8b456a": {
+    "id": "544a11ac4bdc2d470e8b456a",
+    "name": "544a11ac4bdc2d470e8b456a Name",
+    "shortName": "544a11ac4bdc2d470e8b456a ShortName",
+    "updated": "2026-12-26T04:21:42.000Z",
+    "width": 2,
+    "height": 2,
+    "types": [
+     "noFlea"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Secure_container_Alpha",
+    "iconLink": "https://assets.tarkov.dev/544a11ac4bdc2d470e8b456a-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/544a11ac4bdc2d470e8b456a-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/544a11ac4bdc2d470e8b456a-image.webp",
+    "basePrice": 360000,
+    "avg24hPrice": null,
+    "lastLowPrice": null,
+    "changeLast48h": null,
+    "high24hPrice": null,
+    "minLevelForFlea": 0,
+    "containsItems": [],
+    "buyFromTrader": [
+     {
+      "trader": "5935c25fb3acc3127c3d8cd9",
+      "price": 9083,
+      "priceRUB": 1671314,
+      "currency": "EUR",
+      "currencyItem": "569668774bdc2da2298b4568",
+      "minTraderLevel": 2,
+      "taskUnlock": null,
+      "restockAmount": 190000,
+      "buyLimit": 1
+     }
+    ],
+    "sellToTrader": []
+   },
+   "544fb3f34bdc2d03748b456a": {
+    "id": "544fb3f34bdc2d03748b456a",
+    "name": "544fb3f34bdc2d03748b456a Name",
+    "shortName": "544fb3f34bdc2d03748b456a ShortName",
+    "updated": "2026-12-28T23:58:03.000Z",
+    "width": 1,
+    "height": 1,
+    "types": [
+     "injectors",
+     "meds",
+     "provisions"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Morphine_injector",
+    "iconLink": "https://assets.tarkov.dev/544fb3f34bdc2d03748b456a-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/544fb3f34bdc2d03748b456a-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/544fb3f34bdc2d03748b456a-image.webp",
+    "basePrice": 20244,
+    "avg24hPrice": 19601,
+    "lastLowPrice": 22222,
+    "changeLast48h": -2254,
+    "low24hPrice": 14444,
+    "high24hPrice": 32222,
+    "minLevelForFlea": 30,
+    "containsItems": [],
+    "buyFromTrader": [
+     {
+      "trader": "54cb57776803fa99248b456e",
+      "price": 36581,
+      "priceRUB": 36581,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f",
+      "minTraderLevel": 4,
+      "taskUnlock": "669fa3a3ad7f1eac2607ed48",
+      "restockAmount": 280000,
+      "buyLimit": 4
+     }
+    ],
+    "sellToTrader": [
+     {
+      "trader": "54cb57776803fa99248b456e",
+      "price": 8907,
+      "priceRUB": 8907,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "579dc571d53a0658a154fbec",
+      "price": 5061,
+      "priceRUB": 5061,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "5935c25fb3acc3127c3d8cd9",
+      "price": 65,
+      "priceRUB": 8300,
+      "currency": "EUR",
+      "currencyItem": "569668774bdc2da2298b4568"
+     }
+    ]
+   },
+   "55d4491a4bdc2d882f8b456e": {
+    "id": "55d4491a4bdc2d882f8b456e",
+    "name": "55d4491a4bdc2d882f8b456e Name",
+    "shortName": "55d4491a4bdc2d882f8b456e ShortName",
+    "updated": "2026-12-28T23:28:14.000Z",
+    "width": 3,
+    "height": 1,
+    "types": [
+     "mods"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/MP-133_12ga_510mm_barrel",
+    "iconLink": "https://assets.tarkov.dev/55d4491a4bdc2d882f8b456e-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/55d4491a4bdc2d882f8b456e-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/55d4491a4bdc2d882f8b456e-image.webp",
+    "basePrice": 4006,
+    "avg24hPrice": 90000,
+    "lastLowPrice": 90000,
+    "changeLast48h": 0,
+    "minLevelForFlea": 0,
+    "containsItems": [],
+    "buyFromTrader": [
+     {
+      "trader": "5c0647fdd443bc2504c2d371",
+      "price": 5248,
+      "priceRUB": 5248,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f",
+      "minTraderLevel": 3,
+      "taskUnlock": null,
+      "restockAmount": 460000,
+      "buyLimit": 3
+     }
+    ],
+    "sellToTrader": [
+     {
+      "trader": "54cb50c76803fa8b248b4571",
+      "price": 1642,
+      "priceRUB": 1642,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "579dc571d53a0658a154fbec",
+      "price": 1001,
+      "priceRUB": 1001,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "5935c25fb3acc3127c3d8cd9",
+      "price": 13,
+      "priceRUB": 1642,
+      "currency": "EUR",
+      "currencyItem": "569668774bdc2da2298b4568"
+     },
+     {
+      "trader": "5a7c2eca46aef81a7ca2145d",
+      "price": 1762,
+      "priceRUB": 1762,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "6617beeaa9cfa777ca915b7c",
+      "price": 1602,
+      "priceRUB": 1602,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     }
+    ]
+   },
+   "55d45d3f4bdc2d972f8b456c": {
+    "id": "55d45d3f4bdc2d972f8b456c",
+    "name": "55d45d3f4bdc2d972f8b456c Name",
+    "shortName": "55d45d3f4bdc2d972f8b456c ShortName",
+    "updated": "2026-12-28T23:28:14.000Z",
+    "width": 2,
+    "height": 1,
+    "types": [
+     "mods"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/MP-133_beechwood_forestock",
+    "iconLink": "https://assets.tarkov.dev/55d45d3f4bdc2d972f8b456c-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/55d45d3f4bdc2d972f8b456c-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/55d45d3f4bdc2d972f8b456c-image.webp",
+    "basePrice": 1529,
+    "avg24hPrice": 3000,
+    "lastLowPrice": 3000,
+    "changeLast48h": 0,
+    "minLevelForFlea": 0,
+    "containsItems": [],
+    "buyFromTrader": [],
+    "sellToTrader": [
+     {
+      "trader": "54cb50c76803fa8b248b4571",
+      "price": 626,
+      "priceRUB": 626,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "579dc571d53a0658a154fbec",
+      "price": 382,
+      "priceRUB": 382,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "5935c25fb3acc3127c3d8cd9",
+      "price": 5,
+      "priceRUB": 626,
+      "currency": "EUR",
+      "currencyItem": "569668774bdc2da2298b4568"
+     },
+     {
+      "trader": "5a7c2eca46aef81a7ca2145d",
+      "price": 672,
+      "priceRUB": 672,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "6617beeaa9cfa777ca915b7c",
+      "price": 611,
+      "priceRUB": 611,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     }
+    ]
+   },
+   "55d482194bdc2d1d4e8b456b": {
+    "id": "55d482194bdc2d1d4e8b456b",
+    "name": "55d482194bdc2d1d4e8b456b Name",
+    "shortName": "55d482194bdc2d1d4e8b456b ShortName",
+    "updated": "2026-12-28T22:58:06.000Z",
+    "width": 1,
+    "height": 2,
+    "types": [
+     "mods"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/AK-74_5.45x39_6L31_60-round_magazine",
+    "iconLink": "https://assets.tarkov.dev/55d482194bdc2d1d4e8b456b-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/55d482194bdc2d1d4e8b456b-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/55d482194bdc2d1d4e8b456b-image.webp",
+    "basePrice": 18319,
+    "avg24hPrice": 27595,
+    "lastLowPrice": 24000,
+    "changeLast48h": 1423,
+    "low24hPrice": 18888,
+    "high24hPrice": 35000,
+    "minLevelForFlea": 25,
+    "containsItems": [],
+    "buyFromTrader": [
+     {
+      "trader": "54cb50c76803fa8b248b4571",
+      "price": 48582,
+      "priceRUB": 48582,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f",
+      "minTraderLevel": 4,
+      "taskUnlock": null,
+      "restockAmount": 210000,
+      "buyLimit": 6
+     }
+    ],
+    "sellToTrader": [
+     {
+      "trader": "54cb50c76803fa8b248b4571",
+      "price": 7510,
+      "priceRUB": 7510,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "579dc571d53a0658a154fbec",
+      "price": 4579,
+      "priceRUB": 4579,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "5935c25fb3acc3127c3d8cd9",
+      "price": 59,
+      "priceRUB": 7510,
+      "currency": "EUR",
+      "currencyItem": "569668774bdc2da2298b4568"
+     },
+     {
+      "trader": "5a7c2eca46aef81a7ca2145d",
+      "price": 8060,
+      "priceRUB": 8060,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "6617beeaa9cfa777ca915b7c",
+      "price": 7327,
+      "priceRUB": 7327,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     }
+    ]
+   },
+   "55d484b44bdc2d1d4e8b456d": {
+    "id": "55d484b44bdc2d1d4e8b456d",
+    "name": "55d484b44bdc2d1d4e8b456d Name",
+    "shortName": "55d484b44bdc2d1d4e8b456d ShortName",
+    "updated": "2026-12-28T22:58:06.000Z",
+    "width": 2,
+    "height": 1,
+    "types": [
+     "mods"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/MP-133_12ga_6-shell_magazine",
+    "iconLink": "https://assets.tarkov.dev/55d484b44bdc2d1d4e8b456d-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/55d484b44bdc2d1d4e8b456d-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/55d484b44bdc2d1d4e8b456d-image.webp",
+    "basePrice": 1255,
+    "avg24hPrice": 5555,
+    "lastLowPrice": 5555,
+    "changeLast48h": 0,
+    "low24hPrice": 5555,
+    "high24hPrice": 5555,
+    "minLevelForFlea": 25,
+    "containsItems": [],
+    "buyFromTrader": [
+     {
+      "trader": "5c0647fdd443bc2504c2d371",
+      "price": 1645,
+      "priceRUB": 1645,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f",
+      "minTraderLevel": 1,
+      "taskUnlock": null,
+      "restockAmount": 460000,
+      "buyLimit": 10
+     }
+    ],
+    "sellToTrader": [
+     {
+      "trader": "54cb50c76803fa8b248b4571",
+      "price": 514,
+      "priceRUB": 514,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "579dc571d53a0658a154fbec",
+      "price": 313,
+      "priceRUB": 313,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "5935c25fb3acc3127c3d8cd9",
+      "price": 4,
+      "priceRUB": 514,
+      "currency": "EUR",
+      "currencyItem": "569668774bdc2da2298b4568"
+     },
+     {
+      "trader": "5a7c2eca46aef81a7ca2145d",
+      "price": 552,
+      "priceRUB": 552,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "6617beeaa9cfa777ca915b7c",
+      "price": 502,
+      "priceRUB": 502,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     }
+    ]
+   },
+   "56083cba4bdc2de22e8b456f": {
+    "id": "56083cba4bdc2de22e8b456f",
+    "name": "56083cba4bdc2de22e8b456f Name",
+    "shortName": "56083cba4bdc2de22e8b456f ShortName",
+    "updated": "2026-12-28T23:18:02.000Z",
+    "width": 2,
+    "height": 1,
+    "types": [
+     "mods"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/MP-133/153_wooden_stock",
+    "iconLink": "https://assets.tarkov.dev/56083cba4bdc2de22e8b456f-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/56083cba4bdc2de22e8b456f-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/56083cba4bdc2de22e8b456f-image.webp",
+    "basePrice": 1499,
+    "avg24hPrice": 100,
+    "lastLowPrice": 100,
+    "changeLast48h": 0,
+    "minLevelForFlea": 20,
+    "containsItems": [],
+    "buyFromTrader": [
+     {
+      "trader": "5c0647fdd443bc2504c2d371",
+      "price": 1964,
+      "priceRUB": 1964,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f",
+      "minTraderLevel": 1,
+      "taskUnlock": null,
+      "restockAmount": 460000,
+      "buyLimit": 5
+     }
+    ],
+    "sellToTrader": [
+     {
+      "trader": "54cb50c76803fa8b248b4571",
+      "price": 614,
+      "priceRUB": 614,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "579dc571d53a0658a154fbec",
+      "price": 374,
+      "priceRUB": 374,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "5935c25fb3acc3127c3d8cd9",
+      "price": 5,
+      "priceRUB": 614,
+      "currency": "EUR",
+      "currencyItem": "569668774bdc2da2298b4568"
+     },
+     {
+      "trader": "5a7c2eca46aef81a7ca2145d",
+      "price": 659,
+      "priceRUB": 659,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "6617beeaa9cfa777ca915b7c",
+      "price": 599,
+      "priceRUB": 599,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     }
+    ]
+   },
+   "57347ca924597744596b4e71": {
+    "id": "57347ca924597744596b4e71",
+    "name": "57347ca924597744596b4e71 Name",
+    "shortName": "57347ca924597744596b4e71 ShortName",
+    "updated": "2026-12-29T00:18:03.000Z",
+    "width": 2,
+    "height": 1,
+    "types": [
+     "barter"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Graphics_card",
+    "iconLink": "https://assets.tarkov.dev/57347ca924597744596b4e71-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/57347ca924597744596b4e71-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/57347ca924597744596b4e71-image.webp",
+    "basePrice": 198000,
+    "avg24hPrice": 187653,
+    "lastLowPrice": 155000,
+    "changeLast48h": -3633,
+    "low24hPrice": 149999,
+    "high24hPrice": 900000,
+    "minLevelForFlea": 40,
+    "containsItems": [],
+    "buyFromTrader": [],
+    "sellToTrader": [
+     {
+      "trader": "579dc571d53a0658a154fbec",
+      "price": 49500,
+      "priceRUB": 49500,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "5935c25fb3acc3127c3d8cd9",
+      "price": 639,
+      "priceRUB": 81180,
+      "currency": "EUR",
+      "currencyItem": "569668774bdc2da2298b4568"
+     },
+     {
+      "trader": "5a7c2eca46aef81a7ca2145d",
+      "price": 87120,
+      "priceRUB": 87120,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     }
+    ]
+   },
+   "590a373286f774287540368b": {
+    "id": "590a373286f774287540368b",
+    "name": "590a373286f774287540368b Name",
+    "shortName": "590a373286f774287540368b ShortName",
+    "updated": "2026-12-29T00:18:03.000Z",
+    "width": 1,
+    "height": 1,
+    "types": [
+     "barter"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Dry_fuel",
+    "iconLink": "https://assets.tarkov.dev/590a373286f774287540368b-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/590a373286f774287540368b-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/590a373286f774287540368b-image.webp",
+    "basePrice": 42175,
+    "avg24hPrice": 27201,
+    "lastLowPrice": 34000,
+    "changeLast48h": -3500,
+    "low24hPrice": 14999,
+    "high24hPrice": 44000,
+    "minLevelForFlea": 20,
+    "containsItems": [],
+    "buyFromTrader": [],
+    "sellToTrader": [
+     {
+      "trader": "579dc571d53a0658a154fbec",
+      "price": 10543,
+      "priceRUB": 10543,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "5c0647fdd443bc2504c2d371",
+      "price": 18557,
+      "priceRUB": 18557,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     }
+    ]
+   },
+   "591afe0186f77431bd616a11": {
+    "id": "591afe0186f77431bd616a11",
+    "name": "591afe0186f77431bd616a11 Name",
+    "shortName": "591afe0186f77431bd616a11 ShortName",
+    "updated": "2026-12-28T23:58:02.000Z",
+    "width": 1,
+    "height": 1,
+    "types": [
+     "keys"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/ZB-014_key",
+    "iconLink": "https://assets.tarkov.dev/591afe0186f77431bd616a11-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/591afe0186f77431bd616a11-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/591afe0186f77431bd616a11-image.webp",
+    "basePrice": 14634,
+    "avg24hPrice": 80129,
+    "lastLowPrice": 80000,
+    "changeLast48h": 5675,
+    "low24hPrice": 50000,
+    "high24hPrice": 159000,
+    "minLevelForFlea": 25,
+    "containsItems": [],
+    "buyFromTrader": [],
+    "sellToTrader": [
+     {
+      "trader": "579dc571d53a0658a154fbec",
+      "price": 3658,
+      "priceRUB": 3658,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "58330581ace78e27b8b10cee",
+      "price": 6438,
+      "priceRUB": 6438,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     }
+    ]
+   },
+   "5991b51486f77447b112d44f": {
+    "id": "5991b51486f77447b112d44f",
+    "name": "5991b51486f77447b112d44f Name",
+    "shortName": "5991b51486f77447b112d44f ShortName",
+    "updated": "2026-12-28T23:58:03.000Z",
+    "width": 1,
+    "height": 1,
+    "types": [
+     "barter",
+     "specialSlot"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/MS2000_Marker",
+    "iconLink": "https://assets.tarkov.dev/5991b51486f77447b112d44f-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/5991b51486f77447b112d44f-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/5991b51486f77447b112d44f-image.webp",
+    "basePrice": 13923,
+    "avg24hPrice": 18997,
+    "lastLowPrice": 18990,
+    "changeLast48h": -118,
+    "low24hPrice": 18420,
+    "high24hPrice": 19994,
+    "minLevelForFlea": 0,
+    "containsItems": [],
+    "buyFromTrader": [
+     {
+      "trader": "54cb50c76803fa8b248b4571",
+      "price": 18936,
+      "priceRUB": 18936,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f",
+      "minTraderLevel": 1,
+      "taskUnlock": null,
+      "restockAmount": 210000,
+      "buyLimit": 20
+     },
+     {
+      "trader": "5ac3b934156ae10c4430e83c",
+      "price": 19353,
+      "priceRUB": 19353,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f",
+      "minTraderLevel": 1,
+      "taskUnlock": null,
+      "restockAmount": 215000,
+      "buyLimit": 10
+     },
+     {
+      "trader": "54cb57776803fa99248b456e",
+      "price": 19353,
+      "priceRUB": 19353,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f",
+      "minTraderLevel": 1,
+      "taskUnlock": null,
+      "restockAmount": 280000,
+      "buyLimit": 20
+     }
+    ],
+    "sellToTrader": [
+     {
+      "trader": "579dc571d53a0658a154fbec",
+      "price": 3480,
+      "priceRUB": 3480,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "5935c25fb3acc3127c3d8cd9",
+      "price": 45,
+      "priceRUB": 5708,
+      "currency": "EUR",
+      "currencyItem": "569668774bdc2da2298b4568"
+     },
+     {
+      "trader": "5a7c2eca46aef81a7ca2145d",
+      "price": 6126,
+      "priceRUB": 6126,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     }
+    ]
+   },
+   "59e68f6f86f7746c9f75e846": {
+    "id": "59e68f6f86f7746c9f75e846",
+    "name": "59e68f6f86f7746c9f75e846 Name",
+    "shortName": "59e68f6f86f7746c9f75e846 ShortName",
+    "updated": "2026-12-29T00:08:03.000Z",
+    "width": 1,
+    "height": 1,
+    "types": [
+     "ammo",
+     "noFlea"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/5.56x45mm_M856",
+    "iconLink": "https://assets.tarkov.dev/59e68f6f86f7746c9f75e846-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/59e68f6f86f7746c9f75e846-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/59e68f6f86f7746c9f75e846-image.webp",
+    "basePrice": 100,
+    "avg24hPrice": null,
+    "lastLowPrice": null,
+    "changeLast48h": null,
+    "high24hPrice": null,
+    "minLevelForFlea": 25,
+    "containsItems": [],
+    "buyFromTrader": [
+     {
+      "trader": "5935c25fb3acc3127c3d8cd9",
+      "price": 1,
+      "priceRUB": 217,
+      "currency": "EUR",
+      "currencyItem": "569668774bdc2da2298b4568",
+      "minTraderLevel": 1,
+      "taskUnlock": null,
+      "restockAmount": 190000,
+      "buyLimit": 1000
+     }
+    ],
+    "sellToTrader": [
+     {
+      "trader": "54cb50c76803fa8b248b4571",
+      "price": 41,
+      "priceRUB": 41,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "579dc571d53a0658a154fbec",
+      "price": 25,
+      "priceRUB": 25,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "5935c25fb3acc3127c3d8cd9",
+      "price": 0,
+      "priceRUB": 41,
+      "currency": "EUR",
+      "currencyItem": "569668774bdc2da2298b4568"
+     },
+     {
+      "trader": "5a7c2eca46aef81a7ca2145d",
+      "price": 44,
+      "priceRUB": 44,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "6617beeaa9cfa777ca915b7c",
+      "price": 40,
+      "priceRUB": 40,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     }
+    ]
+   },
+   "5a13f46386f7741dd7384b04": {
+    "id": "5a13f46386f7741dd7384b04",
+    "name": "5a13f46386f7741dd7384b04 Name",
+    "shortName": "5a13f46386f7741dd7384b04 ShortName",
+    "updated": "2026-12-28T23:58:03.000Z",
+    "width": 1,
+    "height": 1,
+    "types": [
+     "keys"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Health_Resort_west_wing_room_306_key",
+    "iconLink": "https://assets.tarkov.dev/5a13f46386f7741dd7384b04-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/5a13f46386f7741dd7384b04-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/5a13f46386f7741dd7384b04-image.webp",
+    "basePrice": 28220,
+    "avg24hPrice": 104235,
+    "lastLowPrice": 69999,
+    "changeLast48h": -129771,
+    "low24hPrice": 39960,
+    "high24hPrice": 169999,
+    "minLevelForFlea": 25,
+    "containsItems": [],
+    "buyFromTrader": [],
+    "sellToTrader": [
+     {
+      "trader": "579dc571d53a0658a154fbec",
+      "price": 7055,
+      "priceRUB": 7055,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "58330581ace78e27b8b10cee",
+      "price": 12416,
+      "priceRUB": 12416,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     }
+    ]
+   },
+   "5b4391a586f7745321235ab2": {
+    "id": "5b4391a586f7745321235ab2",
+    "name": "5b4391a586f7745321235ab2 Name",
+    "shortName": "5b4391a586f7745321235ab2 ShortName",
+    "updated": "2026-12-28T23:58:03.000Z",
+    "width": 1,
+    "height": 1,
+    "types": [
+     "barter",
+     "specialSlot"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/WI-FI_Camera",
+    "iconLink": "https://assets.tarkov.dev/5b4391a586f7745321235ab2-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/5b4391a586f7745321235ab2-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/5b4391a586f7745321235ab2-image.webp",
+    "basePrice": 35092,
+    "avg24hPrice": 56426,
+    "lastLowPrice": 51111,
+    "changeLast48h": 2729,
+    "low24hPrice": 45555,
+    "high24hPrice": 80000,
+    "minLevelForFlea": 0,
+    "containsItems": [],
+    "buyFromTrader": [
+     {
+      "trader": "5a7c2eca46aef81a7ca2145d",
+      "price": 43865,
+      "priceRUB": 43865,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f",
+      "minTraderLevel": 1,
+      "taskUnlock": "5b47926a86f7747ccc057c15",
+      "restockAmount": 210000,
+      "buyLimit": 5
+     }
+    ],
+    "sellToTrader": [
+     {
+      "trader": "579dc571d53a0658a154fbec",
+      "price": 8773,
+      "priceRUB": 8773,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "5935c25fb3acc3127c3d8cd9",
+      "price": 113,
+      "priceRUB": 14387,
+      "currency": "EUR",
+      "currencyItem": "569668774bdc2da2298b4568"
+     },
+     {
+      "trader": "5a7c2eca46aef81a7ca2145d",
+      "price": 15440,
+      "priceRUB": 15440,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     }
+    ]
+   },
+   "5d1b33a686f7742523398398": {
+    "id": "5d1b33a686f7742523398398",
+    "name": "5d1b33a686f7742523398398 Name",
+    "shortName": "5d1b33a686f7742523398398 ShortName",
+    "updated": "2026-12-28T23:48:03.000Z",
+    "width": 2,
+    "height": 2,
+    "types": [
+     "barter",
+     "provisions"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Canister_with_purified_water",
+    "iconLink": "https://assets.tarkov.dev/5d1b33a686f7742523398398-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/5d1b33a686f7742523398398-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/5d1b33a686f7742523398398-image.webp",
+    "basePrice": 50000,
+    "avg24hPrice": 56730,
+    "lastLowPrice": 54444,
+    "changeLast48h": -10583,
+    "low24hPrice": 44444,
+    "high24hPrice": 73333,
+    "minLevelForFlea": 0,
+    "containsItems": [],
+    "buyFromTrader": [],
+    "sellToTrader": [
+     {
+      "trader": "579dc571d53a0658a154fbec",
+      "price": 12500,
+      "priceRUB": 12500,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "5c0647fdd443bc2504c2d371",
+      "price": 22000,
+      "priceRUB": 22000,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     }
+    ]
+   },
+   "5d1b36a186f7742523398433": {
+    "id": "5d1b36a186f7742523398433",
+    "name": "5d1b36a186f7742523398433 Name",
+    "shortName": "5d1b36a186f7742523398433 ShortName",
+    "updated": "2026-12-29T00:18:03.000Z",
+    "width": 2,
+    "height": 3,
+    "types": [
+     "barter"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Metal_fuel_tank",
+    "iconLink": "https://assets.tarkov.dev/5d1b36a186f7742523398433-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/5d1b36a186f7742523398433-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/5d1b36a186f7742523398433-image.webp",
+    "basePrice": 48000,
+    "avg24hPrice": 268746,
+    "lastLowPrice": 200000,
+    "changeLast48h": -29489,
+    "low24hPrice": 200000,
+    "high24hPrice": 319998,
+    "minLevelForFlea": 20,
+    "containsItems": [],
+    "buyFromTrader": [
+     {
+      "trader": "5c0647fdd443bc2504c2d371",
+      "price": 238944,
+      "priceRUB": 238944,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f",
+      "minTraderLevel": 2,
+      "taskUnlock": null,
+      "restockAmount": 460000,
+      "buyLimit": 1
+     }
+    ],
+    "sellToTrader": [
+     {
+      "trader": "579dc571d53a0658a154fbec",
+      "price": 12000,
+      "priceRUB": 12000,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "5c0647fdd443bc2504c2d371",
+      "price": 21120,
+      "priceRUB": 21120,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     }
+    ]
+   },
+   "5d1b385e86f774252167b98a": {
+    "id": "5d1b385e86f774252167b98a",
+    "name": "5d1b385e86f774252167b98a Name",
+    "shortName": "5d1b385e86f774252167b98a ShortName",
+    "updated": "2026-12-29T00:18:03.000Z",
+    "width": 1,
+    "height": 2,
+    "types": [
+     "barter"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Water_filter",
+    "iconLink": "https://assets.tarkov.dev/5d1b385e86f774252167b98a-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/5d1b385e86f774252167b98a-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/5d1b385e86f774252167b98a-image.webp",
+    "basePrice": 24500,
+    "avg24hPrice": 32281,
+    "lastLowPrice": 18900,
+    "changeLast48h": -4787,
+    "low24hPrice": 12888,
+    "high24hPrice": 51111,
+    "minLevelForFlea": 20,
+    "containsItems": [],
+    "buyFromTrader": [],
+    "sellToTrader": [
+     {
+      "trader": "54cb57776803fa99248b456e",
+      "price": 10780,
+      "priceRUB": 10780,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "579dc571d53a0658a154fbec",
+      "price": 6125,
+      "priceRUB": 6125,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     }
+    ]
+   },
+   "5d235b4d86f7742e017bc88a": {
+    "id": "5d235b4d86f7742e017bc88a",
+    "name": "5d235b4d86f7742e017bc88a Name",
+    "shortName": "5d235b4d86f7742e017bc88a ShortName",
+    "updated": "2026-12-26T04:21:46.000Z",
+    "width": 1,
+    "height": 1,
+    "types": [
+     "barter",
+     "noFlea"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/GP_coin",
+    "iconLink": "https://assets.tarkov.dev/5d235b4d86f7742e017bc88a-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/5d235b4d86f7742e017bc88a-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/5d235b4d86f7742e017bc88a-image.webp",
+    "basePrice": 7500,
+    "avg24hPrice": null,
+    "lastLowPrice": null,
+    "changeLast48h": null,
+    "high24hPrice": null,
+    "minLevelForFlea": 0,
+    "containsItems": [],
+    "buyFromTrader": [],
+    "sellToTrader": []
+   },
+   "5d40407c86f774318526545a": {
+    "id": "5d40407c86f774318526545a",
+    "name": "5d40407c86f774318526545a Name",
+    "shortName": "5d40407c86f774318526545a ShortName",
+    "updated": "2026-12-28T23:48:03.000Z",
+    "width": 1,
+    "height": 2,
+    "types": [
+     "provisions"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Bottle_of_Tarkovskaya_vodka",
+    "iconLink": "https://assets.tarkov.dev/5d40407c86f774318526545a-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/5d40407c86f774318526545a-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/5d40407c86f774318526545a-image.webp",
+    "basePrice": 25000,
+    "avg24hPrice": 26021,
+    "lastLowPrice": 26999,
+    "changeLast48h": 793,
+    "low24hPrice": 19999,
+    "high24hPrice": 28888,
+    "minLevelForFlea": 0,
+    "containsItems": [],
+    "buyFromTrader": [],
+    "sellToTrader": [
+     {
+      "trader": "54cb50c76803fa8b248b4571",
+      "price": 10250,
+      "priceRUB": 10250,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "579dc571d53a0658a154fbec",
+      "price": 6250,
+      "priceRUB": 6250,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "5c0647fdd443bc2504c2d371",
+      "price": 11000,
+      "priceRUB": 11000,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     }
+    ]
+   },
+   "5e2af37686f774755a234b65": {
+    "id": "5e2af37686f774755a234b65",
+    "name": "5e2af37686f774755a234b65 Name",
+    "shortName": "5e2af37686f774755a234b65 ShortName",
+    "updated": "2026-12-29T00:18:03.000Z",
+    "width": 1,
+    "height": 1,
+    "types": [
+     "barter"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SurvL_Survivor_Lighter",
+    "iconLink": "https://assets.tarkov.dev/5e2af37686f774755a234b65-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/5e2af37686f774755a234b65-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/5e2af37686f774755a234b65-image.webp",
+    "basePrice": 16000,
+    "avg24hPrice": 12230,
+    "lastLowPrice": 12000,
+    "changeLast48h": -1588,
+    "low24hPrice": 8777,
+    "high24hPrice": 18888,
+    "minLevelForFlea": 20,
+    "containsItems": [],
+    "buyFromTrader": [],
+    "sellToTrader": [
+     {
+      "trader": "579dc571d53a0658a154fbec",
+      "price": 4000,
+      "priceRUB": 4000,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "5c0647fdd443bc2504c2d371",
+      "price": 7040,
+      "priceRUB": 7040,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     }
+    ]
+   },
+   "619636be6db0f2477964e710": {
+    "id": "619636be6db0f2477964e710",
+    "name": "619636be6db0f2477964e710 Name",
+    "shortName": "619636be6db0f2477964e710 ShortName",
+    "updated": "2026-12-29T00:08:03.000Z",
+    "width": 1,
+    "height": 1,
+    "types": [
+     "ammo",
+     "noFlea"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/.300_Blackout_M62_Tracer",
+    "iconLink": "https://assets.tarkov.dev/619636be6db0f2477964e710-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/619636be6db0f2477964e710-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/619636be6db0f2477964e710-image.webp",
+    "basePrice": 413,
+    "avg24hPrice": null,
+    "lastLowPrice": null,
+    "changeLast48h": null,
+    "high24hPrice": null,
+    "minLevelForFlea": 25,
+    "containsItems": [],
+    "buyFromTrader": [],
+    "sellToTrader": [
+     {
+      "trader": "54cb50c76803fa8b248b4571",
+      "price": 169,
+      "priceRUB": 169,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "579dc571d53a0658a154fbec",
+      "price": 103,
+      "priceRUB": 103,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "5935c25fb3acc3127c3d8cd9",
+      "price": 1,
+      "priceRUB": 169,
+      "currency": "EUR",
+      "currencyItem": "569668774bdc2da2298b4568"
+     },
+     {
+      "trader": "5a7c2eca46aef81a7ca2145d",
+      "price": 181,
+      "priceRUB": 181,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "6617beeaa9cfa777ca915b7c",
+      "price": 165,
+      "priceRUB": 165,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     }
+    ]
+   },
+   "59faff1d86f7746c51718c9c": {
+    "id": "59faff1d86f7746c51718c9c",
+    "name": "59faff1d86f7746c51718c9c Name",
+    "shortName": "59faff1d86f7746c51718c9c ShortName",
+    "updated": "2026-12-29T00:08:10.000Z",
+    "width": 1,
+    "height": 1,
+    "types": [
+     "barter",
+     "noFlea"
+    ],
+    "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Physical_Bitcoin",
+    "iconLink": "https://assets.tarkov.dev/59faff1d86f7746c51718c9c-icon.webp",
+    "gridImageLink": "https://assets.tarkov.dev/59faff1d86f7746c51718c9c-grid-image.webp",
+    "inspectImageLink": "https://assets.tarkov.dev/59faff1d86f7746c51718c9c-image.webp",
+    "basePrice": 657905,
+    "avg24hPrice": null,
+    "lastLowPrice": null,
+    "changeLast48h": null,
+    "high24hPrice": null,
+    "minLevelForFlea": 30,
+    "containsItems": [],
+    "buyFromTrader": [],
+    "sellToTrader": [
+     {
+      "trader": "579dc571d53a0658a154fbec",
+      "price": 164476,
+      "priceRUB": 164476,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "58330581ace78e27b8b10cee",
+      "price": 289478,
+      "priceRUB": 289478,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     },
+     {
+      "trader": "5935c25fb3acc3127c3d8cd9",
+      "price": 2124,
+      "priceRUB": 269741,
+      "currency": "EUR",
+      "currencyItem": "569668774bdc2da2298b4568"
+     },
+     {
+      "trader": "5a7c2eca46aef81a7ca2145d",
+      "price": 289478,
+      "priceRUB": 289478,
+      "currency": "RUB",
+      "currencyItem": "5449016a4bdc2d6f028b456f"
+     }
+    ]
+   }
+  },
+  "fleaMarket": {
+   "minPlayerLevel": 15
+  }
+ }
+}

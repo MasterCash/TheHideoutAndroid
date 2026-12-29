@@ -115,7 +115,7 @@ class QuestDetailActivity : GodActivity() {
 
                     this.quest = quest
 
-                    val questExtra = questViewModel.questsExtra.observeAsState().value?.find { it.id == questID.toInt() }
+                    val questExtra = questViewModel.questsExtra.observeAsState().value?.find { it.isFor(questID) }
 
                     val objectiveTypes = quest?.objective?.groupBy { it.type }
 
@@ -140,7 +140,7 @@ class QuestDetailActivity : GodActivity() {
                             Column {
                                 Box {
                                     val painter = fadeImagePainter(
-                                        questExtra?.image
+                                        questExtra?.image ?: "https://assets.tarkov.dev/$questID.webp"
                                     )
 
                                     //Hide if landscape
@@ -339,11 +339,11 @@ class QuestDetailActivity : GodActivity() {
                                             }
                                         }
                                     }
-                                    val postQuests = quests?.filter { it.requiredQuestsList()?.contains(quest?.id?.toInt()) == true }
+                                    val postQuests = quests?.filter { it.requiredQuestsList()?.contains(quest?.id) == true }
                                     postQuests?.let {
                                         if (it.isNotEmpty()) {
                                             item {
-                                                PostQuestCard(list = it.map { it.id.toInt() }, userData = userData)
+                                                PostQuestCard(list = it.map { it.id }, userData = userData)
                                             }
                                         }
                                     }
@@ -556,7 +556,7 @@ class QuestDetailActivity : GodActivity() {
 
     @Composable
     fun PreQuestCard(
-        list: List<Int?>,
+        list: List<String?>,
         userData: FSUser?
     ) {
         Card(
@@ -588,7 +588,7 @@ class QuestDetailActivity : GodActivity() {
                     }
                 }
                 list.forEach {
-                    val quest by tarkovRepo.getQuestByID(it.toString()).collectAsState(initial = null)
+                    val quest by tarkovRepo.getQuestByID(it.orEmpty()).collectAsState(initial = null)
                     quest?.let { quest ->
                         SmallQuestItem(quest, userData)
                     }
@@ -599,7 +599,7 @@ class QuestDetailActivity : GodActivity() {
 
     @Composable
     fun PostQuestCard(
-        list: List<Int?>,
+        list: List<String?>,
         userData: FSUser?
     ) {
         Card(
@@ -631,7 +631,7 @@ class QuestDetailActivity : GodActivity() {
                     }
                 }
                 list.forEach {
-                    val quest by tarkovRepo.getQuestByID(it.toString()).collectAsState(initial = null)
+                    val quest by tarkovRepo.getQuestByID(it.orEmpty()).collectAsState(initial = null)
                     quest?.let { quest ->
                         SmallQuestItem(quest, userData)
                     }
@@ -691,7 +691,7 @@ class QuestDetailActivity : GodActivity() {
                     Modifier.padding(end = 16.dp)
                 ) {
                     Image(
-                        painter = painterResource(id = quest.trader().icon),
+                        painter = rememberAsyncImagePainter(quest.traderImage()),
                         contentDescription = "",
                         modifier = Modifier.size(80.dp)
                     )
@@ -702,8 +702,8 @@ class QuestDetailActivity : GodActivity() {
                             .weight(1f),
                         verticalArrangement = Arrangement.Center,
                     ) {
-                        Text(text = quest.trader().id, style = MaterialTheme.typography.h6)
-                        Text(text = "${if(questExtra?.nokappa == true) "Not " else ""}Needed for Kappa", style = MaterialTheme.typography.body2)
+                        Text(text = quest.traderName(), style = MaterialTheme.typography.h6)
+                        Text(text = "${if (quest.requirement?.kappa == false || (quest.requirement?.kappa == null && questExtra?.nokappa == true)) "Not " else ""}Needed for Kappa", style = MaterialTheme.typography.body2)
                     }
                     Column(
                         Modifier.padding(start = 16.dp, top = 16.dp),
@@ -781,7 +781,7 @@ class QuestDetailActivity : GodActivity() {
             text = questViewModel.getObjectiveText(objective)
         }
 
-        val subtitle = questExtra?.objectives?.find { it?.id == objective.id?.toInt() }?.with?.joinToString(", ")
+        val subtitle = questExtra?.objectives?.find { it?.id?.toString() == objective.id }?.with?.joinToString(", ")
 
         when (type) {
             KILL, PICKUP, PLACE -> {
@@ -795,8 +795,12 @@ class QuestDetailActivity : GodActivity() {
             }
             COLLECT, FIND, KEY, BUILD -> {
                 val item: Item? by tarkovRepo.getItemByID(objective.target?.first() ?: "").collectAsState(initial = null)
-                if (item != null)
-                    ObjectiveItemPricing(objective = objective, pricing = item?.pricing)
+                val pricing = item?.pricing ?: objective.targetItem
+                if (pricing != null) {
+                    ObjectiveItemPricing(objective = objective, pricing = pricing)
+                } else if (!objective.description.isNullOrEmpty()) {
+                    ObjectiveItemBasic(title = text, subtitle = subtitle, userData = userData, objective = objective)
+                }
             }
             else -> ObjectiveItemBasic(
                 title = text,

@@ -606,7 +606,7 @@ class MapsActivity : GodActivity() {
                                                                 openActivity(QuestDetailActivity::class.java) {
                                                                     putString(
                                                                         "questID",
-                                                                        quest!!.id.toString()
+                                                                        quests.find { quest!!.isFor(it.id) }?.id ?: quest!!.id.toString()
                                                                     )
                                                                 }
                                                             }
@@ -1167,6 +1167,7 @@ class MapsActivity : GodActivity() {
 
     private fun updateQuestMarkers(selected: List<String> = emptyList(), userData: FSUser?, quests: List<Quest>) {
         Timber.d(selected.toString())
+        val questsExtra = mapViewModel.questsExtra.value
         markers.filter {
             if (it.tag is MapInteractive.Location) {
                 val location = it.tag as MapInteractive.Location
@@ -1184,7 +1185,7 @@ class MapsActivity : GodActivity() {
             }
 
             locationQuests.first { questID ->
-                val quest = quests.find { it.id.toInt() == questID }
+                val quest = questsExtra?.find { it.id == questID }?.let { extra -> quests.find { extra.isFor(it.id) } }
                 quest?.let { quest ->
                     if (userData?.progress?.isQuestCompleted(quest) == true) {
                         if (selected.contains("Completed")) {

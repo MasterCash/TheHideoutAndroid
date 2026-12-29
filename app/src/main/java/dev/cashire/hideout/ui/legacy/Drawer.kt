@@ -27,13 +27,10 @@ import androidx.lifecycle.lifecycleScope
 import coil.annotation.ExperimentalCoilApi
 import com.afollestad.materialdialogs.MaterialDialog
 import com.afollestad.materialdialogs.input.input
-import com.apollographql.apollo3.ApolloClient
-import com.apollographql.apollo3.exception.ApolloNetworkException
+import dev.cashire.hideout.tarkovapi.api.TarkovDevApi
 import dev.cashire.hideout.tarkovapi.MenuDrawerLayout
-import dev.cashire.hideout.tarkovapi.ServerStatusQuery
 import dev.cashire.hideout.tarkovapi.UserSettingsModel
 import dev.cashire.hideout.tarkovapi.models.ServerStatus
-import dev.cashire.hideout.tarkovapi.models.toObj
 import dev.cashire.hideout.NavViewModel
 import dev.cashire.hideout.R
 import dev.cashire.hideout.features.premium.PremiumPusherActivity
@@ -515,7 +512,7 @@ fun MainDrawer(
     navViewModel: NavViewModel,
     lifecycleOwner: LifecycleOwner,
     context: Context,
-    apolloClient: ApolloClient
+    api: TarkovDevApi
 ) {
 
     val selectedDrawerItem by navViewModel.selectedDrawerItem.observeAsState()
@@ -556,8 +553,8 @@ fun MainDrawer(
 
     LaunchedEffect("drawer") {
         try {
-            status = apolloClient.query(ServerStatusQuery()).execute().data?.status?.toObj()
-        } catch (e: ApolloNetworkException) {
+            status = api.serverStatus()
+        } catch (e: Exception) {
             //Most likely no internet connection.
             e.printStackTrace()
         }

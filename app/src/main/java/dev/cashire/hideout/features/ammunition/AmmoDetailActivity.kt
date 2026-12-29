@@ -1037,7 +1037,7 @@ fun PricingCard(
                 pricing.buyFor?.forEach { item ->
                     DataRow(
                         title = "${item.getTitle().toUpperCase(Locale.current)} ", value = Pair(
-                            item.price?.asCurrency(if (item.source == "peacekeeper") "D" else "R"),
+                            item.getPriceAsCurrency(),
                             MaterialTheme.colors.onSurface
                         )
                     )

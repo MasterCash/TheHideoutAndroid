@@ -18,9 +18,9 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil.compose.rememberAsyncImagePainter
-import com.apollographql.apollo3.ApolloClient
+import dev.cashire.hideout.tarkovapi.api.TarkovDevApi
+import dev.cashire.hideout.tarkovapi.models.TarkovMap
 import dev.cashire.hideout.tarkovapi.MapEnums
-import dev.cashire.hideout.tarkovapi.MapsQuery
 import dev.cashire.hideout.NavViewModel
 import dev.cashire.hideout.R
 import dev.cashire.hideout.ui.common.LoadingItem
@@ -30,7 +30,7 @@ import dev.cashire.hideout.compose.theme.BorderColor
 import timber.log.Timber
 
 @Composable
-fun BossesListScreen(navViewModel: NavViewModel, apolloClient: ApolloClient) {
+fun BossesListScreen(navViewModel: NavViewModel, api: TarkovDevApi) {
     val scaffoldState = rememberScaffoldState()
 
     val context = LocalContext.current
@@ -39,18 +39,15 @@ fun BossesListScreen(navViewModel: NavViewModel, apolloClient: ApolloClient) {
     val isSearchOpen by navViewModel.isSearchOpen.observeAsState(false)
     val searchKey by navViewModel.searchKey.observeAsState("")
 
-    var mapData: MapsQuery.Data? by remember { mutableStateOf(null) }
+    var mapData: List<TarkovMap>? by remember { mutableStateOf(null) }
 
     LaunchedEffect(key1 = "maps") {
         try {
-            val data = apolloClient.query(MapsQuery()).execute().data
-            mapData = data
+            mapData = api.maps()
         } catch (e: Exception) {
             e.printStackTrace()
         }
     }
-
-    mapData?.maps?.first()?.bosses?.first()?.name
 
     Scaffold(
         scaffoldState = scaffoldState,
@@ -86,12 +83,10 @@ fun BossesListScreen(navViewModel: NavViewModel, apolloClient: ApolloClient) {
         LazyColumn(
             contentPadding = PaddingValues(horizontal = 0.dp, vertical = 4.dp)
         ) {
-            mapData?.maps?.flatMap { it?.bosses!! }?.distinctBy { it?.name }?.filterNot { it?.name == "Rogue" || it?.name == "Raider" }?.forEach {
+            mapData?.flatMap { it.bosses }?.distinctBy { it.name }?.filterNot { it.name == "Rogue" || it.name == "Raider" }?.forEach {
                 Timber.d(it.toString())
                 item {
-                    it?.let {
-                        BossCard(it, mapData!!)
-                    }
+                    BossCard(it, mapData!!)
                 }
             }
         }
@@ -99,9 +94,9 @@ fun BossesListScreen(navViewModel: NavViewModel, apolloClient: ApolloClient) {
 }
 
 @Composable
-fun BossCard(boss: MapsQuery.Boss, mapData: MapsQuery.Data) {
-    val mapsForBoss = mapData.maps.filter {
-        it?.bosses?.any { it?.name == boss.name } == true
+fun BossCard(boss: TarkovMap.Boss, mapData: List<TarkovMap>) {
+    val mapsForBoss = mapData.filter {
+        it.bosses.any { it.name == boss.name }
     }
 
     val context = LocalContext.current
@@ -159,7 +154,7 @@ fun BossCard(boss: MapsQuery.Boss, mapData: MapsQuery.Data) {
                     ) {
                         mapsForBoss.forEach { map ->
                             Image(
-                                painter = painterResource(id = MapEnums.values().find { it.int.toString() == map?.tarkovDataId }?.icon ?: R.drawable.icons8_map_96),
+                                painter = painterResource(id = MapEnums.values().find { it.int == map.number }?.icon ?: R.drawable.icons8_map_96),
                                 contentDescription = null,
                                 modifier = Modifier.size(16.dp)
                             )
@@ -185,10 +180,10 @@ fun BossCard(boss: MapsQuery.Boss, mapData: MapsQuery.Data) {
     }
 }
 
-fun MapsQuery.Boss.icon(): Int {
+fun TarkovMap.Boss.icon(): Int {
     return when(name) {
         "Reshala" -> R.drawable.reshala
-        "Death Knight" -> R.drawable.knightportrait
+        "Knight", "Death Knight" -> R.drawable.knightportrait
         "Big Pipe" -> R.drawable.bigpipeportrait
         "Cultist Priest" -> R.drawable.cultist
         "Tagilla" -> R.drawable.tagilla

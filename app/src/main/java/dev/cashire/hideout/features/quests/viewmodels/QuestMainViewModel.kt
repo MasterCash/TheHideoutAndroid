@@ -270,6 +270,7 @@ class QuestMainViewModel @Inject constructor(
     }
 
     fun getObjectiveText(questObjective: Quest.QuestObjective): String {
+        questObjective.description?.takeIf { it.isNotEmpty() }?.let { return it }
         val location = mapsList.getMap(questObjective.location?.toInt()) ?: "Any Map"
         val item = if (questObjective.type == "key" || questObjective.targetItem == null) {
             itemsList.value?.find { it.id == questObjective.target?.get(0) }?.pricing ?: questObjective.target?.first()
@@ -306,7 +307,7 @@ class QuestMainViewModel @Inject constructor(
     fun skipToQuest(quest: Quest) {
         viewModelScope.launch {
             quest.requiredQuestsList()?.forEach { id ->
-                val q = questsList.value?.find { it.id.toInt() == id }
+                val q = questsList.value?.find { it.id == id }
                 if (q != null) {
                     q.completed()
                     skipToQuest(q)

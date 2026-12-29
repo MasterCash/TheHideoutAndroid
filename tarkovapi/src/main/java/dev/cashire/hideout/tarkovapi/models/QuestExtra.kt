@@ -21,6 +21,9 @@ class QuestExtra : ArrayList<QuestExtra.QuestExtraItem>(){
         val dialogue: String? = null,
         val guideImages: List<String>? = null
     ) {
+        /** Quests from tarkov.dev use the game's own ids, while the database shipped with the app has older numbers. */
+        fun isFor(questId: String): Boolean = questId == gameId || questId == id?.toString()
+
         data class Locales(
             val en: String? = null
         )

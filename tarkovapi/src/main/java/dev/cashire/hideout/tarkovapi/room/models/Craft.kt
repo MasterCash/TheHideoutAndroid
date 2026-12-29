@@ -3,7 +3,6 @@ package dev.cashire.hideout.tarkovapi.room.models
 import androidx.room.Entity
 import androidx.room.PrimaryKey
 import com.apollographql.apollo3.mpp.currentTimeMillis
-import dev.cashire.hideout.tarkovapi.fragment.TaskItem
 import dev.cashire.hideout.tarkovapi.models.Hideout
 import dev.cashire.hideout.tarkovapi.utils.euroToRouble
 import dev.cashire.hideout.tarkovapi.utils.fromDtoR

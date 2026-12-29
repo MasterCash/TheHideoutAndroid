@@ -14,9 +14,9 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.apollographql.apollo3.ApolloClient
+import dev.cashire.hideout.tarkovapi.api.TarkovDevApi
+import dev.cashire.hideout.tarkovapi.models.TarkovMap
 import dev.cashire.hideout.tarkovapi.MapEnums
-import dev.cashire.hideout.tarkovapi.MapsQuery
 import dev.cashire.hideout.tarkovapi.utils.openActivity
 import dev.cashire.hideout.NavViewModel
 import dev.cashire.hideout.R
@@ -26,7 +26,7 @@ import dev.cashire.hideout.compose.components.SearchToolbar
 import dev.cashire.hideout.compose.theme.White
 
 @Composable
-fun MapsListScreen(navViewModel: NavViewModel, apolloClient: ApolloClient) {
+fun MapsListScreen(navViewModel: NavViewModel, api: TarkovDevApi) {
     val scaffoldState = rememberScaffoldState()
 
     val context = LocalContext.current
@@ -35,12 +35,11 @@ fun MapsListScreen(navViewModel: NavViewModel, apolloClient: ApolloClient) {
     val isSearchOpen by navViewModel.isSearchOpen.observeAsState(false)
     val searchKey by navViewModel.searchKey.observeAsState("")
 
-    var mapData: MapsQuery.Data? by remember { mutableStateOf(null) }
+    var mapData: List<TarkovMap>? by remember { mutableStateOf(null) }
 
     LaunchedEffect(key1 = "maps") {
         try {
-            val data = apolloClient.query(MapsQuery()).execute().data
-            mapData = data
+            mapData = api.maps()
         } catch (e: Exception) {
             e.printStackTrace()
         }
@@ -73,11 +72,9 @@ fun MapsListScreen(navViewModel: NavViewModel, apolloClient: ApolloClient) {
         LazyColumn(
             contentPadding = PaddingValues(horizontal = 0.dp, vertical = 4.dp)
         ) {
-            mapData?.maps?.forEach {
+            mapData?.forEach {
                 item {
-                    it?.let {
-                        MapCard(it)
-                    }
+                    MapCard(it)
                 }
             }
         }
@@ -85,7 +82,7 @@ fun MapsListScreen(navViewModel: NavViewModel, apolloClient: ApolloClient) {
 }
 
 @Composable
-fun MapCard(mapData: MapsQuery.Map) {
+fun MapCard(mapData: TarkovMap) {
 
     val context = LocalContext.current
     Card(
@@ -103,7 +100,7 @@ fun MapCard(mapData: MapsQuery.Map) {
             verticalAlignment = Alignment.CenterVertically
         ) {
             Image(
-                painter = painterResource(id = MapEnums.values().find { it.int.toString() == mapData.tarkovDataId }?.icon ?: R.drawable.icons8_map_96),
+                painter = painterResource(id = MapEnums.values().find { it.int == mapData.number }?.icon ?: R.drawable.icons8_map_96),
                 contentDescription = "",
                 modifier = Modifier.size(40.dp)
             )
@@ -111,7 +108,7 @@ fun MapCard(mapData: MapsQuery.Map) {
                 Modifier.padding(start = 16.dp)
             ) {
                 Text(
-                    text = mapData.name ?: "",
+                    text = mapData.name,
                     style = MaterialTheme.typography.subtitle1,
                     fontWeight = FontWeight.Medium,
                     color = White
@@ -127,10 +124,10 @@ fun MapCard(mapData: MapsQuery.Map) {
     }
 }
 
-fun MapsQuery.Boss.icon(): Int {
+fun TarkovMap.Boss.icon(): Int {
     return when(name) {
         "Reshala" -> R.drawable.reshala
-        "Death Knight" -> R.drawable.knightportrait
+        "Knight", "Death Knight" -> R.drawable.knightportrait
         "Big Pipe" -> R.drawable.bigpipeportrait
         "Cultist Priest" -> R.drawable.cultist
         "Tagilla" -> R.drawable.tagilla

@@ -291,7 +291,7 @@ class NavActivity : GodActivity() {
                             navViewModel = navViewModel,
                             lifeCycleOwner,
                             this@NavActivity,
-                            apolloClient
+                            tarkovDevApi
                         )
                         val testUser by fsUser.observeAsState()
                         Timber.d("USER: $testUser")
@@ -390,7 +390,7 @@ class NavActivity : GodActivity() {
                                 it.arguments?.getString("trader"),
                                 navViewModel,
                                 tarkovRepo,
-                                apolloClient
+                                tarkovDevApi
                             )
                         }
                         composable("news") {
@@ -404,7 +404,7 @@ class NavActivity : GodActivity() {
                         composable("restock") {
                             RestockTimersScreen(
                                 navViewModel,
-                                apolloClient
+                                tarkovDevApi
                             )
                         }
                         composable("price_alerts") {
@@ -424,11 +424,11 @@ class NavActivity : GodActivity() {
                         composable("bosses") {
                             BossesListScreen(
                                 navViewModel,
-                                apolloClient
+                                tarkovDevApi
                             )
                         }
                         composable("map_info") {
-                            MapsListScreen(navViewModel = navViewModel, apolloClient = apolloClient)
+                            MapsListScreen(navViewModel = navViewModel, api = tarkovDevApi)
                         }
                     }
 

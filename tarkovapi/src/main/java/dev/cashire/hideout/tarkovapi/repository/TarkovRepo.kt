@@ -59,8 +59,6 @@ class TarkovRepo @Inject constructor(
 
     fun getAllCrafts(): Flow<List<Craft>> = craftDao.getAllCrafts()
 
-    fun isQuestRequiredForKappa(id: String): Flow<Int> = questDao.isQuestRequiredForKappa(id)
-
     fun numOfQuests(): Flow<Int> = questDao.numOfQuests()
     fun getAllQuests(): Flow<List<Quest>> = questDao.getAlLQuests()
     suspend fun getAllQuestsOnce(): List<Quest> = questDao.getAlLQuestsOnce()

@@ -41,6 +41,14 @@ android {
     kapt {
         correctErrorTypes = true
     }
+
+    testOptions {
+        unitTests.returnDefaultValues = true
+        unitTests.all {
+            // A folder of full tarkov.dev downloads to check the data code against, see TarkovDevFullDataTest
+            systemProperty 'tarkovDevData', System.getenv('TARKOV_DEV_DATA') ?: ''
+        }
+    }
     namespace 'dev.cashire.hideout.tarkovapi'
 
 }
@@ -74,6 +82,9 @@ dependencies {
     implementation(androidx.room)
 
     implementation 'com.google.code.gson:gson:2.10.1'
+    api(libs.okhttp)
+
+    testImplementation(libs.junit4)
 
 
     api "com.github.MFlisar.MaterialPreferences:core:1.1.2"

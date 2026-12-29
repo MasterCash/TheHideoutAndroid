@@ -36,12 +36,9 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import coil.annotation.ExperimentalCoilApi
 import coil.compose.rememberAsyncImagePainter
-import com.apollographql.apollo3.ApolloClient
-import com.apollographql.apollo3.exception.ApolloNetworkException
-import dev.cashire.hideout.tarkovapi.TraderResetTimersQuery
+import dev.cashire.hideout.tarkovapi.api.TarkovDevApi
 import dev.cashire.hideout.tarkovapi.models.TraderInfo
 import dev.cashire.hideout.tarkovapi.models.TraderReset
-import dev.cashire.hideout.tarkovapi.models.toObj
 import dev.cashire.hideout.tarkovapi.repository.TarkovRepo
 import dev.cashire.hideout.tarkovapi.room.enums.Traders
 import dev.cashire.hideout.tarkovapi.room.models.Barter
@@ -73,7 +70,7 @@ import timber.log.Timber
     kotlinx.coroutines.ExperimentalCoroutinesApi::class
 )
 @Composable
-fun TraderScreen(trader: String?, navViewModel: NavViewModel, tarkovRepo: TarkovRepo, apolloClient: ApolloClient) {
+fun TraderScreen(trader: String?, navViewModel: NavViewModel, tarkovRepo: TarkovRepo, api: TarkovDevApi) {
     val titles: List<String> = listOf("LL1", "LL2", "LL3", "LL4", "ALL")
 
     val searchKey by navViewModel.searchKey.observeAsState("")
@@ -96,15 +93,12 @@ fun TraderScreen(trader: String?, navViewModel: NavViewModel, tarkovRepo: Tarkov
 
     LaunchedEffect("traders") {
         try {
-            resetTimers = apolloClient.query(TraderResetTimersQuery()).execute().data?.toObj()
+            resetTimers = api.traderResets()
 
             while (true) {
                 resetTime = resetTimers?.getTrader(trader ?: "")?.getResetTimeSpan() ?: ""
                 delay(1000.toLong())
             }
-        } catch (e: ApolloNetworkException) {
-            //Most likely no internet connection.
-            e.printStackTrace()
         } catch (e: java.lang.Exception) {
             e.printStackTrace()
         }

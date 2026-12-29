@@ -16,13 +16,10 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import com.afollestad.materialdialogs.MaterialDialog
 import com.afollestad.materialdialogs.list.listItemsSingleChoice
-import com.apollographql.apollo3.ApolloClient
-import com.apollographql.apollo3.exception.ApolloNetworkException
-import dev.cashire.hideout.tarkovapi.TraderResetTimersQuery
+import dev.cashire.hideout.tarkovapi.api.TarkovDevApi
 import dev.cashire.hideout.tarkovapi.TraderRestockTime
 import dev.cashire.hideout.tarkovapi.UserSettingsModel
 import dev.cashire.hideout.tarkovapi.models.TraderReset
-import dev.cashire.hideout.tarkovapi.models.toObj
 import dev.cashire.hideout.tarkovapi.room.enums.Traders
 import dev.cashire.hideout.NavViewModel
 import dev.cashire.hideout.ui.common.LoadingItem
@@ -36,7 +33,7 @@ import timber.log.Timber
 @Composable
 fun RestockTimersScreen(
     navViewModel: NavViewModel,
-    apolloClient: ApolloClient
+    api: TarkovDevApi
 ) {
 
     val scaffoldState = rememberScaffoldState()
@@ -48,19 +45,15 @@ fun RestockTimersScreen(
         while (true) {
             try {
                 Timber.d("Reloading")
-                val newData = apolloClient.query(TraderResetTimersQuery()).execute().data?.toObj()
+                val newData = api.traderResets()
                 if (newData != resetTimers) {
                     resetTimers = newData
                 }
                 delay(1000 * 60)
 
-            } catch (e: ApolloNetworkException) {
-                //Most likely no internet connection.
-                e.printStackTrace()
-                delay(1000 * 5)
             } catch (e: java.lang.Exception) {
                 e.printStackTrace()
-                delay(1000 * 5)
+                delay(1000 * 30)
             }
         }
     }

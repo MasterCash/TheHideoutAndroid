@@ -29,11 +29,12 @@ data class Quest(
 
     data class QuestRequirement(
         val level: Int? = null,
-        val quests: List<List<Int?>?>? = null,
-        val prerequisiteQuests: List<List<Quest?>?>? = null
+        val quests: List<List<String?>?>? = null,
+        val prerequisiteQuests: List<List<Quest?>?>? = null,
+        val kappa: Boolean? = null
     )
 
-    fun requiredQuestsList(): List<Int?>? {
+    fun requiredQuestsList(): List<String?>? {
         return requirement?.quests?.flatMap { it.orEmpty() }
     }
 
@@ -43,9 +44,12 @@ data class Quest(
         val target: List<String>? = null,
         val number: Int? = null,
         val location: String? = null,
-        val targetItem: Pricing? = null
+        val targetItem: Pricing? = null,
+        /** The full text of the objective, when the service sent one. */
+        val description: String? = null
     ) {
         fun toStringBasic(): String {
+            if (!description.isNullOrEmpty()) return description
             val location = dev.cashire.hideout.tarkovapi.room.enums.Maps.values().find { it.int == location?.toInt() }?.id
             return when (type) {
                 "kill" -> "${getNumber()} ${target?.first()} on $location"

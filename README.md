@@ -66,6 +66,7 @@ What's new in `v2`?
 Gradle must run on **JDK 17**. Newer versions, including 21 and 25, don't work with the Gradle version this project uses yet. The Android SDK with platform 33 is also required.
 
 - **Command line:** set `JAVA_HOME` to a JDK 17 install, then run `./gradlew :app:assembleBetaDebug` (`gradlew.bat` on Windows).
+- **Tests:** `./gradlew :tarkovapi:testDebugUnitTest` checks the code that reads game data from tarkov.dev.
 - **Android Studio:** choose a JDK 17 under *Settings > Build, Execution, Deployment > Build Tools > Gradle > Gradle JDK*.
 
 ## Contribution

@@ -457,8 +457,9 @@ class QuestInRaidActivity : GodActivity() {
             KEY -> {
                 val item: Item? by tarkovRepo.getItemByID(objective.target?.first() ?: "")
                     .collectAsState(initial = null)
-                if (item != null)
-                    ObjectiveItemPricing(objective = objective, pricing = item?.pricing)
+                val pricing = item?.pricing ?: objective.targetItem
+                if (pricing != null)
+                    ObjectiveItemPricing(objective = objective, pricing = pricing)
             }
             COLLECT, FIND, BUILD -> return
             else -> ObjectiveItemBasic(

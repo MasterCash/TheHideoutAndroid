@@ -1,0 +1,18 @@
+{
+ "data": {
+  "56f40101d2720b2a4d8b45d6 Name": "Customs",
+  "653e6760052c01c1c805532f Name": "Ground Zero",
+  "ZoneDormitory": "Dorms",
+  "ZoneGasStation": "New Gas Station",
+  "ZoneScavBase": "Stronghold",
+  "bossBully": "Reshala",
+  "bossKnight": "Knight",
+  "bossPartisan": "Partisan",
+  "followerBigPipe": "Big Pipe",
+  "followerBirdEye": "Birdeye",
+  "followerBully": "Reshala Guard",
+  "gifter": "Santa Claus",
+  "sectantPriest": "Cultist Priest",
+  "sectantWarrior": "Cultist Warrior"
+ }
+}
