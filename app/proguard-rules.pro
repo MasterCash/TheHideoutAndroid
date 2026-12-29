@@ -24,14 +24,14 @@
 -keepattributes Signature
 -keepattributes *Annotation*
 
--keep class com.austinhodak.thehideout.firebase.** { *; }
--keep class com.austinhodak.thehideout.features.calculator.models.** { *; }
--keep class com.austinhodak.thehideout.features.weapons.builder.WeaponBuild { *; }
--keep class com.austinhodak.thehideout.features.weapons.builder.WeaponBuild$BuildMod { *; }
--keep class com.austinhodak.thehideout.features.calculator.views.HealthBar$Health { *; }
--keep class com.austinhodak.thehideout.features.flea_market.detail.FleaItemDetail$NavItem { *; }
--keep class com.austinhodak.thehideout.features.map.models.** { *; }
--keep class com.austinhodak.thehideout.features.news.models.** { *; }
+-keep class dev.cashire.hideout.firebase.** { *; }
+-keep class dev.cashire.hideout.features.calculator.models.** { *; }
+-keep class dev.cashire.hideout.features.weapons.builder.WeaponBuild { *; }
+-keep class dev.cashire.hideout.features.weapons.builder.WeaponBuild$BuildMod { *; }
+-keep class dev.cashire.hideout.features.calculator.views.HealthBar$Health { *; }
+-keep class dev.cashire.hideout.features.flea_market.detail.FleaItemDetail$NavItem { *; }
+-keep class dev.cashire.hideout.features.map.models.** { *; }
+-keep class dev.cashire.hideout.features.news.models.** { *; }
 
 -keepclassmembers class **.R$* {
     public static <fields>;
@@ -39,14 +39,14 @@
 
 -keep class **.R$*
 
--keep class com.austinhodak.thehideout.features.crafts.CraftDetailActivity$ItemSubtitle { *; }
--keep class com.austinhodak.thehideout.features.barters.BarterDetailActivity$ItemSubtitle { *; }
+-keep class dev.cashire.hideout.features.crafts.CraftDetailActivity$ItemSubtitle { *; }
+-keep class dev.cashire.hideout.features.barters.BarterDetailActivity$ItemSubtitle { *; }
 
 -keepclassmembers class com.google.firebase.database.GenericTypeIndicator {
   *;
 }
 
--keep class com.austinhodak.thehideout.features.premium.** { *; }
+-keep class dev.cashire.hideout.features.premium.** { *; }
 
 
 

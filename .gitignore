@@ -9,7 +9,7 @@
 .cxx
 local.properties
 /app/.localazy
-/tarkovapi/schemas/com.austinhodak.tarkovapi.room.AppDatabase/*
+/tarkovapi/schemas/dev.cashire.hideout.tarkovapi.room.AppDatabase/*
 .vscode/
 /app/full/
 *.apk

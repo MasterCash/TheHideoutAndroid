@@ -21,8 +21,8 @@
 #-renamesourcefileattribute SourceFile
 -keepattributes SourceFile,LineNumberTable
 
--keep class com.austinhodak.tarkovapi.models.** { *; }
--keep class com.austinhodak.tarkovapi.room.models.** { *; }
+-keep class dev.cashire.hideout.tarkovapi.models.** { *; }
+-keep class dev.cashire.hideout.tarkovapi.room.models.** { *; }
 
 -keep @androidx.room.Entity class *
 

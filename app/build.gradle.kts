@@ -17,18 +17,18 @@ plugins {
 
 apollo {
     service("service") {
-        packageName.set("com.austinhodak.thehideout")
+        packageName.set("dev.cashire.hideout")
         codegenModels.set("responseBased")
     }
 }
 
 android {
-    namespace = "com.austinhodak.thehideout"
+    namespace = "dev.cashire.hideout"
 
     compileSdk = 33
 
     defaultConfig {
-        applicationId = "com.austinhodak.thehideout"
+        applicationId = "dev.cashire.hideout"
         minSdk = 24
         targetSdk = 33
 

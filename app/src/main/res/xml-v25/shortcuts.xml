@@ -9,7 +9,7 @@
         android:shortcutDisabledMessage="@string/shortcut_flea">
         <intent
             android:action="shortcut.flea"
-            android:targetPackage="com.austinhodak.thehideout"
-            android:targetClass="com.austinhodak.thehideout.MainActivity" />
+            android:targetPackage="dev.cashire.hideout"
+            android:targetClass="dev.cashire.hideout.MainActivity" />
     </shortcut>
 </shortcuts>

@@ -1,4 +1,4 @@
-appId: com.austinhodak.thehideout.debug
+appId: dev.cashire.hideout
 ---
 - launchApp
 - tapOn: "search"
