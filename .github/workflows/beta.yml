@@ -11,7 +11,7 @@ jobs:
     uses: ./.github/workflows/gradle_package.yml
     secrets: inherit
   app_build:
-    name: Github, Firebase, and Sentry Release
+    name: Github and Firebase Release
     runs-on: ubuntu-latest
 #    outputs:
 #      gplay: ${{ steps.gplay.outputs.filePath }}
@@ -37,15 +37,6 @@ jobs:
           prerelease: true
           files: |
             ./app/build/outputs/apk/beta/release/app-beta-release.apk
-
-      - name: Create a Sentry.io release
-        uses: getsentry/action-release@v1
-        env:
-          SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
-          SENTRY_ORG: ${{ secrets.SENTRY_ORG }}
-          SENTRY_PROJECT: ${{ secrets.SENTRY_PROJECT }}
-        with:
-          environment: beta
 
   play_publish:
     name: Publish to Google Play
@@ -110,9 +101,6 @@ jobs:
           KEYSTORE_ALIAS: ${{ secrets.KEY_ALIAS }}
           KEYSTORE_ALIAS_PASSWORD: ${{ secrets.KEY_PASSWORD }}
           VERSION_CODE: ${{ env.VERSION_CODE }}
-          SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
-          SENTRY_ORG: ${{ secrets.SENTRY_ORG }}
-          SENTRY_PROJECT: ${{ secrets.SENTRY_PROJECT }}
         with:
           arguments: bundleBetaRelease
           cache-disabled: true

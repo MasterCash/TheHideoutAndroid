@@ -1,6 +1,3 @@
-import io.sentry.android.gradle.extensions.InstrumentationFeature
-import java.util.EnumSet
-
 plugins {
     id("com.android.application")
     id("kotlin-android")
@@ -12,7 +9,6 @@ plugins {
     id("com.apollographql.apollo3").version("3.7.4")
     id("com.google.android.libraries.mapsplatform.secrets-gradle-plugin")
     id("com.google.firebase.firebase-perf")
-    id("io.sentry.android.gradle").version("3.4.1")
 }
 
 apollo {
@@ -93,13 +89,6 @@ android {
     }
 }
 
-sentry {
-    tracingInstrumentation {
-        enabled.set(true)
-        features.set(EnumSet.allOf(InstrumentationFeature::class.java) - InstrumentationFeature.DATABASE)
-    }
-}
-
 kotlin {
     jvmToolchain {
         languageVersion.set(JavaLanguageVersion.of(17))
@@ -130,8 +119,6 @@ dependencies {
     implementation(androidx.tracing)
 
     implementation(libs.realm)
-
-    implementation(libs.sentry)
 
     implementation(libs.oss.licenses)
 

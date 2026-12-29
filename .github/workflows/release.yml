@@ -7,7 +7,7 @@ on:
 
 jobs:
   app_build:
-    name: Github, Firebase, and Sentry Release
+    name: Github and Firebase Release
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
@@ -74,15 +74,6 @@ jobs:
           VERSION: ${{ env.VERSION_NAME }}
           VERSION_CODE: ${{ env.VERSION_CODE }}
         run: ./gradlew assembleFullRelease
-
-      - name: Create a Sentry.io release
-        uses: getsentry/action-release@v1
-        env:
-          SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
-          SENTRY_ORG: ${{ secrets.SENTRY_ORG }}
-          SENTRY_PROJECT: ${{ secrets.SENTRY_PROJECT }}
-        with:
-          environment: production
 
   play_publish:
     name: Publish to Google Play
